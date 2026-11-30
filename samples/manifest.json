@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-11-28T11:47:52Z",
-  "source": "selection.csv",
+  "generated": "2026-11-29T17:43:29Z",
+  "source": "selection_all.csv",
   "domains": {
     "printed": {
       "bn": [
@@ -116,6 +116,120 @@
           "width": 2526,
           "height": 3993,
           "id": "printed-gu-5"
+        }
+      ],
+      "hi": [
+        {
+          "src": "samples/printed/hi/01.jpg",
+          "thumb": "samples/printed/hi/01.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86179.jpg",
+          "modality": "printed",
+          "sample_id": "81153",
+          "sha256": "a9ed0ce8a0f29d8151ec60e69082331ba211feb42cae18a1609d1fc565afe059",
+          "width": 4974,
+          "height": 7796,
+          "id": "printed-hi-1"
+        },
+        {
+          "src": "samples/printed/hi/02.jpg",
+          "thumb": "samples/printed/hi/02.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86088.jpg",
+          "modality": "printed",
+          "sample_id": "81062",
+          "sha256": "faef82b975cf37f9d7004f7deae574d78805b2568854266f73f236e2203f3d7e",
+          "width": 2404,
+          "height": 3794,
+          "id": "printed-hi-2"
+        },
+        {
+          "src": "samples/printed/hi/03.jpg",
+          "thumb": "samples/printed/hi/03.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86111.jpg",
+          "modality": "printed",
+          "sample_id": "81085",
+          "sha256": "b6203f29efc081e8876803290875705dfd500a71f69fe43665d7642d6ffe47bc",
+          "width": 2818,
+          "height": 4521,
+          "id": "printed-hi-3"
+        },
+        {
+          "src": "samples/printed/hi/04.jpg",
+          "thumb": "samples/printed/hi/04.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86145.jpg",
+          "modality": "printed",
+          "sample_id": "81119",
+          "sha256": "e40f97a78942f7e04d658da1c89d0534b6b12b06391ab9394bcd36e734594b27",
+          "width": 2746,
+          "height": 4559,
+          "id": "printed-hi-4"
+        },
+        {
+          "src": "samples/printed/hi/05.jpg",
+          "thumb": "samples/printed/hi/05.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86084.jpg",
+          "modality": "printed",
+          "sample_id": "81058",
+          "sha256": "65f4f9d41538af28730263e2e133d34b294bb22bb873d867779a3ec564f0a43c",
+          "width": 2702,
+          "height": 3860,
+          "id": "printed-hi-5"
+        }
+      ],
+      "ml": [
+        {
+          "src": "samples/printed/ml/01.jpg",
+          "thumb": "samples/printed/ml/01.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/83989.jpg",
+          "modality": "printed",
+          "sample_id": "91437",
+          "sha256": "22fe87a2546f2369835c81847089acdf2dfcb4e02563c10bbf758fbb4308131f",
+          "width": 2905,
+          "height": 4630,
+          "id": "printed-ml-1"
+        },
+        {
+          "src": "samples/printed/ml/02.jpg",
+          "thumb": "samples/printed/ml/02.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/84001.jpg",
+          "modality": "printed",
+          "sample_id": "91449",
+          "sha256": "00bbc7607d252a8cb4216aa6a9bd14b81e78b2a74b9dc7928db255c463d5f645",
+          "width": 3030,
+          "height": 4619,
+          "id": "printed-ml-2"
+        },
+        {
+          "src": "samples/printed/ml/03.jpg",
+          "thumb": "samples/printed/ml/03.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/83947.jpg",
+          "modality": "printed",
+          "sample_id": "91398",
+          "sha256": "11a06b8d56a79fe63fa34f59002f7cded44bcaa144c50a3e54fa7b6982d56931",
+          "width": 3067,
+          "height": 4591,
+          "id": "printed-ml-3"
+        },
+        {
+          "src": "samples/printed/ml/04.jpg",
+          "thumb": "samples/printed/ml/04.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/84037.jpg",
+          "modality": "printed",
+          "sample_id": "91481",
+          "sha256": "dab75db52ec9293820036f61f13d3934611fbb187aac9f40401480a153636aa1",
+          "width": 2869,
+          "height": 4558,
+          "id": "printed-ml-4"
+        },
+        {
+          "src": "samples/printed/ml/05.jpg",
+          "thumb": "samples/printed/ml/05.thumb.jpg",
+          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/83980.jpg",
+          "modality": "printed",
+          "sample_id": "91428",
+          "sha256": "1b50bad5940fd8e646f5afed87aff38fd2d7bd59e96f25926d7a5440fd9a2906",
+          "width": 2620,
+          "height": 4378,
+          "id": "printed-ml-5"
         }
       ],
       "mr": [
