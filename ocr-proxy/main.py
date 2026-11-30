@@ -6,7 +6,12 @@ where CORS does not apply. Request and response bodies are passed through
 unchanged. Document contents are not logged.
 
   POST /ocr/infer     -> OCR_URL    (text OCR: printed shashiocr, handwritten V-01.11.00.00)
-  POST /layout/table  -> TABLE_URL  (table extraction, multipart upload)
+  POST /layout/table    -> TABLE_URL  (table extraction, multipart upload)
+  POST /layout/table_d  -> TABLE_URL  (same; explicit name of the Table_D model)
+
+Table extraction uses the Table_D structure model (/layout/table_d on the
+layout server). Set TABLE_URL=https://ilocr.iiit.ac.in/layout/table to go back
+to the old OhMyTable model.
 """
 
 import os
@@ -17,7 +22,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import Response
 
 OCR_URL = os.getenv("UPSTREAM_URL", "https://ilocr.iiit.ac.in/ocr/infer")
-TABLE_URL = os.getenv("TABLE_URL", "https://ilocr.iiit.ac.in/layout/table")
+TABLE_URL = os.getenv("TABLE_URL", "https://ilocr.iiit.ac.in/layout/table_d")
 
 # Comma-separated list of origins allowed to call this proxy, for example:
 # ALLOWED_ORIGINS=https://yourname.github.io,http://localhost:8000
@@ -79,5 +84,6 @@ async def infer(request: Request):
 
 
 @app.post("/layout/table")
+@app.post("/layout/table_d")
 async def table(request: Request):
     return await _forward(request, TABLE_URL)

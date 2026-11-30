@@ -3,7 +3,9 @@
 Forwards requests from the web page to the IIIT servers and adds the CORS headers the browser needs:
 
 - `POST /ocr/infer` → `https://ilocr.iiit.ac.in/ocr/infer` (printed `shashiocr`, handwritten `V-01.11.00.00`)
-- `POST /layout/table` → `https://ilocr.iiit.ac.in/layout/table` (table extraction)
+- `POST /layout/table` and `POST /layout/table_d` → `https://ilocr.iiit.ac.in/layout/table_d` (table extraction with the Table_D model)
+
+  Set `TABLE_URL=https://ilocr.iiit.ac.in/layout/table` to go back to the old OhMyTable model.
 
 Not needed if the IIIT servers already send CORS headers for your page (see `../server/README.md`).
 
@@ -42,6 +44,7 @@ It should return the same response as the direct curl test: `[{"text":"","meta":
    - `ALLOWED_ORIGINS` = `https://<your-username>.github.io,http://localhost:8000`
 
    Use the origin only: scheme and domain, no repo path, no trailing slash.
+   Leave `TABLE_URL` unset to use Table_D (`/layout/table_d`).
 5. Deploy. Your proxy URL will look like `https://ocr-proxy-xxxx.onrender.com`.
 
 Test the table path:

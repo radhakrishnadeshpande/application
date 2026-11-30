@@ -6,7 +6,7 @@ Web page for Indian-language OCR on the IIIT-H ilocr models.
 |---|---|---|
 | Printed text | `shashiocr` | `https://ilocr.iiit.ac.in/ocr/infer` |
 | Handwritten text | `V-01.11.00.00` | `https://ilocr.iiit.ac.in/ocr/infer` |
-| Table extraction | OhMyTable structure + `V-01.13.01.00` cell OCR (handwritten tables: `V-01.11.00.00`) | `https://ilocr.iiit.ac.in/layout/table` |
+| Table extraction | Table_D structure + `V-01.13.01.00` cell OCR (handwritten tables: `V-01.11.00.00`) | `https://ilocr.iiit.ac.in/layout/table_d` (old OhMyTable model: `/layout/table`) |
 
 ## What is in this repository
 
@@ -14,7 +14,7 @@ Web page for Indian-language OCR on the IIIT-H ilocr models.
 |---|---|---|
 | `index.html` | The web page | GitHub Pages |
 | `ocr-proxy/` | Adds CORS headers so the page can call the IIIT servers | Render (only if needed, see below) |
-| `server/table/` | Table route `/layout/table` (copy of `layout-parser/server/modules/table`) | Layout server |
+| `server/table/` | Old table route `/layout/table` (OhMyTable; copy of `layout-parser/server/modules/table`). The page now uses `/layout/table_d` | Layout server |
 | `server/table_docker/` | OhMyTable container `layout:table` (finds tables and cells) | Layout server |
 
 ## Is Render needed?
