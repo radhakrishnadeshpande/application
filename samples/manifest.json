@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-11-30T06:27:48Z",
-  "source": "selection_tables.csv",
+  "generated": "2026-11-30T09:56:29Z",
+  "source": "selection_hw.csv",
   "domains": {
     "printed": {
       "bn": [
@@ -460,6 +460,28 @@
           "width": 3072,
           "height": 4080,
           "id": "handwritten-bn-5"
+        },
+        {
+          "src": "samples/handwritten/bn/06.jpg",
+          "thumb": "samples/handwritten/bn/06.thumb.jpg",
+          "source_url": "internet_data/bengali/0001.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_bengali_0001",
+          "sha256": "0d8697bf9fedb1ad5880feef5605d07878d961ff13c2499825ecd0ae8a39cddb",
+          "width": 663,
+          "height": 424,
+          "id": "handwritten-bn-6"
+        },
+        {
+          "src": "samples/handwritten/bn/07.jpg",
+          "thumb": "samples/handwritten/bn/07.thumb.jpg",
+          "source_url": "internet_data/bengali/0003.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_bengali_0003",
+          "sha256": "0480676d5f9738cb145dced8abb5ebe1ee19722f4554f85852fee7cd0268bf1d",
+          "width": 1653,
+          "height": 2339,
+          "id": "handwritten-bn-7"
         }
       ],
       "gu": [
@@ -517,6 +539,28 @@
           "width": 4000,
           "height": 3000,
           "id": "handwritten-gu-5"
+        },
+        {
+          "src": "samples/handwritten/gu/06.jpg",
+          "thumb": "samples/handwritten/gu/06.thumb.jpg",
+          "source_url": "internet_data/gujarati/G-81.007.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_gujarati_G-81.007",
+          "sha256": "5f3ac8d8b9021c890644c964ea1eb351629350ce8654c056b1a95257fe70f6b1",
+          "width": 2480,
+          "height": 3507,
+          "id": "handwritten-gu-6"
+        },
+        {
+          "src": "samples/handwritten/gu/07.jpg",
+          "thumb": "samples/handwritten/gu/07.thumb.jpg",
+          "source_url": "internet_data/gujarati/G-95.007.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_gujarati_G-95.007",
+          "sha256": "c597c74a301754ae07f515842f316cac9f4d0ec2c01d4758e7227ba7649f2a73",
+          "width": 2480,
+          "height": 3507,
+          "id": "handwritten-gu-7"
         }
       ],
       "hi": [
@@ -574,6 +618,52 @@
           "width": 3000,
           "height": 4000,
           "id": "handwritten-hi-5"
+        },
+        {
+          "src": "samples/handwritten/hi/06.jpg",
+          "thumb": "samples/handwritten/hi/06.thumb.jpg",
+          "source_url": "internet_data/hindi/0005.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_hindi_0005",
+          "sha256": "e25c57f93616bac0abfb2be0ea568c57bd22ae2d72cf5f2e43b90d4853add158",
+          "width": 2860,
+          "height": 4050,
+          "id": "handwritten-hi-6"
+        },
+        {
+          "src": "samples/handwritten/hi/07.jpg",
+          "thumb": "samples/handwritten/hi/07.thumb.jpg",
+          "source_url": "internet_data/hindi/H-55.010.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_hindi_H-55.010",
+          "sha256": "c5d2dc214bda0e1876d1ed0914a401371b5a4838c7b1ceffbe513fc03ff49cd6",
+          "width": 2480,
+          "height": 3507,
+          "id": "handwritten-hi-7"
+        }
+      ],
+      "kn": [
+        {
+          "src": "samples/handwritten/kn/01.jpg",
+          "thumb": "samples/handwritten/kn/01.thumb.jpg",
+          "source_url": "internet_data/kannada/0011.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_kannada_0011",
+          "sha256": "aaf12ba66f37a03845359dbabb2527b32ae63aec74189717b49fdf62ca2c6360",
+          "width": 1257,
+          "height": 2150,
+          "id": "handwritten-kn-1"
+        },
+        {
+          "src": "samples/handwritten/kn/02.jpg",
+          "thumb": "samples/handwritten/kn/02.thumb.jpg",
+          "source_url": "internet_data/kannada/0014.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_kannada_0014",
+          "sha256": "8ddf51b61f6b8b79e37db5a9ab4a3b0760f63f922b7e6a684e90f09ab289b09c",
+          "width": 1837,
+          "height": 2560,
+          "id": "handwritten-kn-2"
         }
       ],
       "ml": [
@@ -631,6 +721,28 @@
           "width": 1502,
           "height": 2200,
           "id": "handwritten-ml-5"
+        },
+        {
+          "src": "samples/handwritten/ml/06.jpg",
+          "thumb": "samples/handwritten/ml/06.thumb.jpg",
+          "source_url": "internet_data/malayalam/0003.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_malayalam_0003",
+          "sha256": "51afea5c04972199593c51a23d51ae86b66ac67f1e12176dbf7dded3b2c6159f",
+          "width": 1403,
+          "height": 2234,
+          "id": "handwritten-ml-6"
+        },
+        {
+          "src": "samples/handwritten/ml/07.jpg",
+          "thumb": "samples/handwritten/ml/07.thumb.jpg",
+          "source_url": "internet_data/malayalam/0007.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_malayalam_0007",
+          "sha256": "e516977d918614d6f188fb8736085c32c8e9a852590ef2ef35a64a9c9f70be75",
+          "width": 1600,
+          "height": 1080,
+          "id": "handwritten-ml-7"
         }
       ],
       "mr": [
@@ -802,6 +914,28 @@
           "width": 3120,
           "height": 4160,
           "id": "handwritten-te-5"
+        },
+        {
+          "src": "samples/handwritten/te/06.jpg",
+          "thumb": "samples/handwritten/te/06.thumb.jpg",
+          "source_url": "internet_data/telugu/t 140 class 6.19.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_telugu_t 140 class 6.19",
+          "sha256": "50d8e285e4aada6e51195687b7bf47943dd84663995b7ba3425e015f17c7f0a1",
+          "width": 2119,
+          "height": 2754,
+          "id": "handwritten-te-6"
+        },
+        {
+          "src": "samples/handwritten/te/07.jpg",
+          "thumb": "samples/handwritten/te/07.thumb.jpg",
+          "source_url": "internet_data/telugu/T-115 class 7.56.jpg",
+          "modality": "handwritten",
+          "sample_id": "internet_telugu_T-115 class 7.56",
+          "sha256": "1112f330ad14440b9720701539a83159ece479e79d73506e46ee4429be5f7487",
+          "width": 2125,
+          "height": 2852,
+          "id": "handwritten-te-7"
         }
       ]
     },
