@@ -6,61 +6,6 @@
     "printed": {
       "bn": [
         {
-          "src": "samples/printed/bn/01.jpg",
-          "thumb": "samples/printed/bn/01.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1010/84964.jpg",
-          "modality": "printed",
-          "sample_id": "79145",
-          "sha256": "77f660d00b2256fa628628546512553a22a3b06a668c35c862c8171ad28cc601",
-          "width": 3196,
-          "height": 5081,
-          "id": "printed-bn-1"
-        },
-        {
-          "src": "samples/printed/bn/02.jpg",
-          "thumb": "samples/printed/bn/02.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1010/85007.jpg",
-          "modality": "printed",
-          "sample_id": "79188",
-          "sha256": "c34ea2a19708c8f78fa38564fb4519acb26eeed65ad68f125e008a74970d0a37",
-          "width": 2849,
-          "height": 4792,
-          "id": "printed-bn-2"
-        },
-        {
-          "src": "samples/printed/bn/03.jpg",
-          "thumb": "samples/printed/bn/03.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1010/85049.jpg",
-          "modality": "printed",
-          "sample_id": "79230",
-          "sha256": "136ab13c908bcdb81cb75a50d9a789c23c0abcf5fb76e3f31c9ae3bd1a1584f1",
-          "width": 2756,
-          "height": 4543,
-          "id": "printed-bn-3"
-        },
-        {
-          "src": "samples/printed/bn/04.jpg",
-          "thumb": "samples/printed/bn/04.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1010/85057.jpg",
-          "modality": "printed",
-          "sample_id": "79238",
-          "sha256": "c6051c6a75c346e3db858ab9ed516392bbd342552989146fff298230a0b7a88e",
-          "width": 2364,
-          "height": 3712,
-          "id": "printed-bn-4"
-        },
-        {
-          "src": "samples/printed/bn/05.jpg",
-          "thumb": "samples/printed/bn/05.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1010/84989.jpg",
-          "modality": "printed",
-          "sample_id": "79170",
-          "sha256": "e52bec4ea8e9eac2d1685f572f9ee202de55c77a2f048d598c675c22edd4e692",
-          "width": 2698,
-          "height": 4489,
-          "id": "printed-bn-5"
-        },
-        {
           "src": "samples/printed/bn/06.jpg",
           "thumb": "samples/printed/bn/06.thumb.jpg",
           "source_url": "printed_selected/bengali/1-BENGALI_1.jpg",
@@ -161,61 +106,6 @@
         }
       ],
       "gu": [
-        {
-          "src": "samples/printed/gu/01.jpg",
-          "thumb": "samples/printed/gu/01.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1126/79046.jpg",
-          "modality": "printed",
-          "sample_id": "91583",
-          "sha256": "48d9f3aafad824eb0aab993799521771854c810fdaf4a6316afe37fbe2fab8d6",
-          "width": 2500,
-          "height": 4013,
-          "id": "printed-gu-1"
-        },
-        {
-          "src": "samples/printed/gu/02.jpg",
-          "thumb": "samples/printed/gu/02.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1126/79035.jpg",
-          "modality": "printed",
-          "sample_id": "91572",
-          "sha256": "2f8f5df0c37eb318404e47b00dddaa87f3f2a05e7d09157006cecd1bc9e8d762",
-          "width": 2750,
-          "height": 4647,
-          "id": "printed-gu-2"
-        },
-        {
-          "src": "samples/printed/gu/03.jpg",
-          "thumb": "samples/printed/gu/03.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1126/79065.jpg",
-          "modality": "printed",
-          "sample_id": "91599",
-          "sha256": "09f69faec0c8eca8187b1eea6f165636cfeeb1403107ea1d6a8eb2fcd0ff4102",
-          "width": 2656,
-          "height": 3955,
-          "id": "printed-gu-3"
-        },
-        {
-          "src": "samples/printed/gu/04.jpg",
-          "thumb": "samples/printed/gu/04.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1126/79073.jpg",
-          "modality": "printed",
-          "sample_id": "91607",
-          "sha256": "a02f0ddf8e9fb9a579b19b92893781498c40a12b66af725a8b414560e016b905",
-          "width": 3819,
-          "height": 5319,
-          "id": "printed-gu-4"
-        },
-        {
-          "src": "samples/printed/gu/05.jpg",
-          "thumb": "samples/printed/gu/05.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1126/79037.jpg",
-          "modality": "printed",
-          "sample_id": "91574",
-          "sha256": "a42060726830a69b43ee504352f2148874ada45ccf46ee2e18d9bee65afaa9d8",
-          "width": 2526,
-          "height": 3993,
-          "id": "printed-gu-5"
-        },
         {
           "src": "samples/printed/gu/06.jpg",
           "thumb": "samples/printed/gu/06.thumb.jpg",
@@ -318,61 +208,6 @@
       ],
       "hi": [
         {
-          "src": "samples/printed/hi/01.jpg",
-          "thumb": "samples/printed/hi/01.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86179.jpg",
-          "modality": "printed",
-          "sample_id": "81153",
-          "sha256": "a9ed0ce8a0f29d8151ec60e69082331ba211feb42cae18a1609d1fc565afe059",
-          "width": 4974,
-          "height": 7796,
-          "id": "printed-hi-1"
-        },
-        {
-          "src": "samples/printed/hi/02.jpg",
-          "thumb": "samples/printed/hi/02.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86088.jpg",
-          "modality": "printed",
-          "sample_id": "81062",
-          "sha256": "faef82b975cf37f9d7004f7deae574d78805b2568854266f73f236e2203f3d7e",
-          "width": 2404,
-          "height": 3794,
-          "id": "printed-hi-2"
-        },
-        {
-          "src": "samples/printed/hi/03.jpg",
-          "thumb": "samples/printed/hi/03.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86111.jpg",
-          "modality": "printed",
-          "sample_id": "81085",
-          "sha256": "b6203f29efc081e8876803290875705dfd500a71f69fe43665d7642d6ffe47bc",
-          "width": 2818,
-          "height": 4521,
-          "id": "printed-hi-3"
-        },
-        {
-          "src": "samples/printed/hi/04.jpg",
-          "thumb": "samples/printed/hi/04.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86145.jpg",
-          "modality": "printed",
-          "sample_id": "81119",
-          "sha256": "e40f97a78942f7e04d658da1c89d0534b6b12b06391ab9394bcd36e734594b27",
-          "width": 2746,
-          "height": 4559,
-          "id": "printed-hi-4"
-        },
-        {
-          "src": "samples/printed/hi/05.jpg",
-          "thumb": "samples/printed/hi/05.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1028/86084.jpg",
-          "modality": "printed",
-          "sample_id": "81058",
-          "sha256": "65f4f9d41538af28730263e2e133d34b294bb22bb873d867779a3ec564f0a43c",
-          "width": 2702,
-          "height": 3860,
-          "id": "printed-hi-5"
-        },
-        {
           "src": "samples/printed/hi/06.jpg",
           "thumb": "samples/printed/hi/06.thumb.jpg",
           "source_url": "printed_selected/hindi/1-HINDI_1.jpg",
@@ -474,61 +309,6 @@
       ],
       "kn": [
         {
-          "src": "samples/printed/kn/01.jpg",
-          "thumb": "samples/printed/kn/01.thumb.jpg",
-          "source_url": "printed_selected/kannada/1-KANNADA_1.jpg",
-          "modality": "printed",
-          "sample_id": "printed_selected_kannada_1-KANNADA_1",
-          "sha256": "73260681e211dd18a2364632f4a52d0f2122b7ef274f12b575ab5a47bb78a6eb",
-          "width": 1700,
-          "height": 2200,
-          "id": "printed-kn-1"
-        },
-        {
-          "src": "samples/printed/kn/02.jpg",
-          "thumb": "samples/printed/kn/02.thumb.jpg",
-          "source_url": "printed_selected/kannada/FinancialLiteracyGuide-Kannada_15.jpg",
-          "modality": "printed",
-          "sample_id": "printed_selected_kannada_FinancialLiteracyGuide-Kannada_15",
-          "sha256": "1b06fb29a81d9778df52a889e417a896061199502e921b59204334de3f62067a",
-          "width": 1655,
-          "height": 2339,
-          "id": "printed-kn-2"
-        },
-        {
-          "src": "samples/printed/kn/03.jpg",
-          "thumb": "samples/printed/kn/03.thumb.jpg",
-          "source_url": "printed_selected/kannada/FinancialLiteracyGuide-Kannada_16.jpg",
-          "modality": "printed",
-          "sample_id": "printed_selected_kannada_FinancialLiteracyGuide-Kannada_16",
-          "sha256": "9276b8c82e745d9c15d4cce80cb3f61c48357b8583951c461d0a3e43b4f5e87e",
-          "width": 1655,
-          "height": 2340,
-          "id": "printed-kn-3"
-        },
-        {
-          "src": "samples/printed/kn/04.jpg",
-          "thumb": "samples/printed/kn/04.thumb.jpg",
-          "source_url": "printed_selected/kannada/FinancialLiteracyGuide-Kannada_26.jpg",
-          "modality": "printed",
-          "sample_id": "printed_selected_kannada_FinancialLiteracyGuide-Kannada_26",
-          "sha256": "7bdda1f20e828c3f69041a20905444e2e89f0b5d5fccb293f2af75b56384d721",
-          "width": 1655,
-          "height": 2339,
-          "id": "printed-kn-4"
-        },
-        {
-          "src": "samples/printed/kn/05.jpg",
-          "thumb": "samples/printed/kn/05.thumb.jpg",
-          "source_url": "printed_selected/kannada/FinancialLiteracyGuide-Kannada_29.jpg",
-          "modality": "printed",
-          "sample_id": "printed_selected_kannada_FinancialLiteracyGuide-Kannada_29",
-          "sha256": "ff8c0b1fd7b8f7c4ec989da90d6c3fc65fb927f209ee03ce1d8cdef927de5d98",
-          "width": 1655,
-          "height": 2339,
-          "id": "printed-kn-5"
-        },
-        {
           "src": "samples/printed/kn/06.jpg",
           "thumb": "samples/printed/kn/06.thumb.jpg",
           "source_url": "printed_selected/kannada/FinancialLiteracyGuide-Kannada_36.jpg",
@@ -574,61 +354,6 @@
         }
       ],
       "ml": [
-        {
-          "src": "samples/printed/ml/01.jpg",
-          "thumb": "samples/printed/ml/01.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/83989.jpg",
-          "modality": "printed",
-          "sample_id": "91437",
-          "sha256": "22fe87a2546f2369835c81847089acdf2dfcb4e02563c10bbf758fbb4308131f",
-          "width": 2905,
-          "height": 4630,
-          "id": "printed-ml-1"
-        },
-        {
-          "src": "samples/printed/ml/02.jpg",
-          "thumb": "samples/printed/ml/02.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/84001.jpg",
-          "modality": "printed",
-          "sample_id": "91449",
-          "sha256": "00bbc7607d252a8cb4216aa6a9bd14b81e78b2a74b9dc7928db255c463d5f645",
-          "width": 3030,
-          "height": 4619,
-          "id": "printed-ml-2"
-        },
-        {
-          "src": "samples/printed/ml/03.jpg",
-          "thumb": "samples/printed/ml/03.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/83947.jpg",
-          "modality": "printed",
-          "sample_id": "91398",
-          "sha256": "11a06b8d56a79fe63fa34f59002f7cded44bcaa144c50a3e54fa7b6982d56931",
-          "width": 3067,
-          "height": 4591,
-          "id": "printed-ml-3"
-        },
-        {
-          "src": "samples/printed/ml/04.jpg",
-          "thumb": "samples/printed/ml/04.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/84037.jpg",
-          "modality": "printed",
-          "sample_id": "91481",
-          "sha256": "dab75db52ec9293820036f61f13d3934611fbb187aac9f40401480a153636aa1",
-          "width": 2869,
-          "height": 4558,
-          "id": "printed-ml-4"
-        },
-        {
-          "src": "samples/printed/ml/05.jpg",
-          "thumb": "samples/printed/ml/05.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1125/83980.jpg",
-          "modality": "printed",
-          "sample_id": "91428",
-          "sha256": "1b50bad5940fd8e646f5afed87aff38fd2d7bd59e96f25926d7a5440fd9a2906",
-          "width": 2620,
-          "height": 4378,
-          "id": "printed-ml-5"
-        },
         {
           "src": "samples/printed/ml/06.jpg",
           "thumb": "samples/printed/ml/06.thumb.jpg",
@@ -731,61 +456,6 @@
       ],
       "mr": [
         {
-          "src": "samples/printed/mr/01.jpg",
-          "thumb": "samples/printed/mr/01.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1011/85963.jpg",
-          "modality": "printed",
-          "sample_id": "79394",
-          "sha256": "4055eaf97659909c4cead4f3bdfb2d9f994370bf9b214ab460b485dc0d5c66f2",
-          "width": 3072,
-          "height": 4943,
-          "id": "printed-mr-1"
-        },
-        {
-          "src": "samples/printed/mr/02.jpg",
-          "thumb": "samples/printed/mr/02.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1011/85983.jpg",
-          "modality": "printed",
-          "sample_id": "79414",
-          "sha256": "798f4985df8e7b5e4829b61eb2f0951c887d1969360e1ae0f5454e0468804dc4",
-          "width": 2480,
-          "height": 3509,
-          "id": "printed-mr-2"
-        },
-        {
-          "src": "samples/printed/mr/03.jpg",
-          "thumb": "samples/printed/mr/03.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1011/85883.jpg",
-          "modality": "printed",
-          "sample_id": "79314",
-          "sha256": "f8de892cd6bdd59649c22af6efe28e8b9c721e25ecf34232b37e7ca30cbc1fd3",
-          "width": 2993,
-          "height": 4546,
-          "id": "printed-mr-3"
-        },
-        {
-          "src": "samples/printed/mr/04.jpg",
-          "thumb": "samples/printed/mr/04.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1011/85955.jpg",
-          "modality": "printed",
-          "sample_id": "79386",
-          "sha256": "c0a7cfbc3a961a2341bac98bf17092410f4ee7400a03cb5548f032a9198d4a30",
-          "width": 3051,
-          "height": 4633,
-          "id": "printed-mr-4"
-        },
-        {
-          "src": "samples/printed/mr/05.jpg",
-          "thumb": "samples/printed/mr/05.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1011/85926.jpg",
-          "modality": "printed",
-          "sample_id": "79357",
-          "sha256": "2446c13f85c753c0f93213e82af9ae33c69fa8cf36693350d97fc8d9aca7c967",
-          "width": 3062,
-          "height": 4582,
-          "id": "printed-mr-5"
-        },
-        {
           "src": "samples/printed/mr/06.jpg",
           "thumb": "samples/printed/mr/06.thumb.jpg",
           "source_url": "printed_selected/marathi/1-MARATHI_1.jpg",
@@ -887,61 +557,6 @@
       ],
       "ta": [
         {
-          "src": "samples/printed/ta/01.jpg",
-          "thumb": "samples/printed/ta/01.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1138/85626.jpg",
-          "modality": "printed",
-          "sample_id": "92455",
-          "sha256": "75a439217d37dc8487b40dd76a64f591aa412fbd3317211729cfe9a8cc1f17c3",
-          "width": 2610,
-          "height": 4026,
-          "id": "printed-ta-1"
-        },
-        {
-          "src": "samples/printed/ta/02.jpg",
-          "thumb": "samples/printed/ta/02.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1138/85599.jpg",
-          "modality": "printed",
-          "sample_id": "92428",
-          "sha256": "c24550c04b4d9b225038a99abea717446883eb16537385f138fe59387de31cda",
-          "width": 2686,
-          "height": 4520,
-          "id": "printed-ta-2"
-        },
-        {
-          "src": "samples/printed/ta/03.jpg",
-          "thumb": "samples/printed/ta/03.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1138/85677.jpg",
-          "modality": "printed",
-          "sample_id": "92506",
-          "sha256": "63bb60b5bdeb9d78b241471628b8a83e1ebb2fb4547eff9e422c292b530850cd",
-          "width": 1300,
-          "height": 1736,
-          "id": "printed-ta-3"
-        },
-        {
-          "src": "samples/printed/ta/04.jpg",
-          "thumb": "samples/printed/ta/04.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1138/85586.jpg",
-          "modality": "printed",
-          "sample_id": "92415",
-          "sha256": "bb494af8589d317d44c5e9886f86dae3af9324a4e898990e59fd9c54f94badce",
-          "width": 2245,
-          "height": 3572,
-          "id": "printed-ta-4"
-        },
-        {
-          "src": "samples/printed/ta/05.jpg",
-          "thumb": "samples/printed/ta/05.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1138/85559.jpg",
-          "modality": "printed",
-          "sample_id": "92388",
-          "sha256": "889dcb1bc2b68b2c4e44e61adf06365db043e359459b1fb7d31f015646fff8d2",
-          "width": 2808,
-          "height": 4475,
-          "id": "printed-ta-5"
-        },
-        {
           "src": "samples/printed/ta/06.jpg",
           "thumb": "samples/printed/ta/06.thumb.jpg",
           "source_url": "printed_selected/tamil/1-TAMIL_1.jpg",
@@ -1042,61 +657,6 @@
         }
       ],
       "te": [
-        {
-          "src": "samples/printed/te/01.jpg",
-          "thumb": "samples/printed/te/01.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1003/85280.jpg",
-          "modality": "printed",
-          "sample_id": "78311",
-          "sha256": "bff4767e70cbaeed629c016ace6d8156193884090723a474330299d923207c83",
-          "width": 3098,
-          "height": 4846,
-          "id": "printed-te-1"
-        },
-        {
-          "src": "samples/printed/te/02.jpg",
-          "thumb": "samples/printed/te/02.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1003/85307.jpg",
-          "modality": "printed",
-          "sample_id": "78338",
-          "sha256": "bf548169d0a65c2bbee491f1fca7542684bb224b35240a923328d3dea11dab8f",
-          "width": 2861,
-          "height": 4933,
-          "id": "printed-te-2"
-        },
-        {
-          "src": "samples/printed/te/03.jpg",
-          "thumb": "samples/printed/te/03.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1003/85292.jpg",
-          "modality": "printed",
-          "sample_id": "78323",
-          "sha256": "5af1c0aac1b76f6f0542d873cd9e14678f7c2063139b0ddd5b859e06830f4cff",
-          "width": 3562,
-          "height": 4520,
-          "id": "printed-te-3"
-        },
-        {
-          "src": "samples/printed/te/04.jpg",
-          "thumb": "samples/printed/te/04.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1003/85288.jpg",
-          "modality": "printed",
-          "sample_id": "78319",
-          "sha256": "af7c52c31427fc2c638de7e8557a2a3f1a0914e383654e09b3fa971e3922ce6a",
-          "width": 3047,
-          "height": 4628,
-          "id": "printed-te-4"
-        },
-        {
-          "src": "samples/printed/te/05.jpg",
-          "thumb": "samples/printed/te/05.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1003/85350.jpg",
-          "modality": "printed",
-          "sample_id": "78381",
-          "sha256": "bfa82b3f86d0f56d75f25c52c161be338c3d8244d30f04cf7717aa8fc2dfbdf1",
-          "width": 2516,
-          "height": 3846,
-          "id": "printed-te-5"
-        },
         {
           "src": "samples/printed/te/06.jpg",
           "thumb": "samples/printed/te/06.thumb.jpg",
@@ -1370,17 +930,6 @@
           "id": "handwritten-hi-1"
         },
         {
-          "src": "samples/handwritten/hi/02.jpg",
-          "thumb": "samples/handwritten/hi/02.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1080/83860.jpg",
-          "modality": "handwritten",
-          "sample_id": "86359",
-          "sha256": "bc7f5e7bef63975260352b6fcdb96f4ed6c8a457230c800ce23b9a35c9b316c2",
-          "width": 2193,
-          "height": 937,
-          "id": "handwritten-hi-2"
-        },
-        {
           "src": "samples/handwritten/hi/03.jpg",
           "thumb": "samples/handwritten/hi/03.thumb.jpg",
           "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1080/83873.jpg",
@@ -1574,17 +1123,6 @@
           "id": "handwritten-mr-3"
         },
         {
-          "src": "samples/handwritten/mr/04.jpg",
-          "thumb": "samples/handwritten/mr/04.thumb.jpg",
-          "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1072/84490.jpg",
-          "modality": "handwritten",
-          "sample_id": "85364",
-          "sha256": "70c75d8fb026a6faebfef65a4e828152711061e4bbc34c090e3f55970dd1a0df",
-          "width": 2448,
-          "height": 3264,
-          "id": "handwritten-mr-4"
-        },
-        {
           "src": "samples/handwritten/mr/05.jpg",
           "thumb": "samples/handwritten/mr/05.thumb.jpg",
           "source_url": "https://ilocr.iiit.ac.in/ocr_testing/media/uploaded_images/1072/84470.jpg",
@@ -1772,30 +1310,6 @@
           "id": "table-bn-3"
         },
         {
-          "src": "samples/table/bn/04.jpg",
-          "thumb": "samples/table/bn/04.thumb.jpg",
-          "source_url": "tables_selected/bengali/FinancialLiteracyGuide-Bengali_10.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_bengali_FinancialLiteracyGuide-Bengali_10",
-          "sha256": "a98ecb88bbbccf8f476c0fd7bced96c8a5ffa8aecce4ec9bed5d4d8d3e665bb3",
-          "width": 1806,
-          "height": 2534,
-          "id": "table-bn-4"
-        },
-        {
-          "src": "samples/table/bn/05.jpg",
-          "thumb": "samples/table/bn/05.thumb.jpg",
-          "source_url": "tables_selected/bengali/FinancialLiteracyGuide-Bengali_17.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_bengali_FinancialLiteracyGuide-Bengali_17",
-          "sha256": "05b9cfdff2b153026f56925ff11087de4165d3729106bed5326d7b0cdbd06471",
-          "width": 1803,
-          "height": 2534,
-          "id": "table-bn-5"
-        },
-        {
           "src": "samples/table/bn/06.jpg",
           "thumb": "samples/table/bn/06.thumb.jpg",
           "source_url": "tables_selected/bengali/FinancialLiteracyGuide-Bengali_18.jpg",
@@ -1806,18 +1320,6 @@
           "width": 1803,
           "height": 2534,
           "id": "table-bn-6"
-        },
-        {
-          "src": "samples/table/bn/07.jpg",
-          "thumb": "samples/table/bn/07.thumb.jpg",
-          "source_url": "tables_selected/bengali/MSME Report_August 2022_Bengali Final_18.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_bengali_MSME Report_August 2022_Bengali Final_18",
-          "sha256": "fc97c21832cb6bac90f059feada1bcd262a0d3c1d9742f86482492680c020adf",
-          "width": 1696,
-          "height": 2096,
-          "id": "table-bn-7"
         },
         {
           "src": "samples/table/bn/08.jpg",
@@ -1858,18 +1360,6 @@
           "id": "table-gu-2"
         },
         {
-          "src": "samples/table/gu/03.jpg",
-          "thumb": "samples/table/gu/03.thumb.jpg",
-          "source_url": "AnnualReport_Gujarati_12703.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "AnnualReport_Gujarati_12703",
-          "sha256": "bb0204d520ccb01c5e8c86aaaae72dae6eeb5f5732b92557bdfb0ded21bb78ff",
-          "width": 595,
-          "height": 841,
-          "id": "table-gu-3"
-        },
-        {
           "src": "samples/table/gu/04.jpg",
           "thumb": "samples/table/gu/04.thumb.jpg",
           "source_url": "AnnualReport_Gujarati_12752.jpg",
@@ -1892,30 +1382,6 @@
           "width": 595,
           "height": 842,
           "id": "table-gu-5"
-        },
-        {
-          "src": "samples/table/gu/06.jpg",
-          "thumb": "samples/table/gu/06.thumb.jpg",
-          "source_url": "tables_selected/gujarati/financialliteracyGuide-Gujarati_10.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_gujarati_financialliteracyGuide-Gujarati_10",
-          "sha256": "bf9b00a1e2b1d997400550434da5eedb0206c45a7f305bbfaf760d2f3fe8b1ee",
-          "width": 1806,
-          "height": 2534,
-          "id": "table-gu-6"
-        },
-        {
-          "src": "samples/table/gu/07.jpg",
-          "thumb": "samples/table/gu/07.thumb.jpg",
-          "source_url": "tables_selected/gujarati/financialliteracyGuide-Gujarati_17.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_gujarati_financialliteracyGuide-Gujarati_17",
-          "sha256": "29630d58958ecd12e1b48bccfab2b32dbc10ced8ee81f07b1ba30b6ccde02b69",
-          "width": 1806,
-          "height": 2534,
-          "id": "table-gu-7"
         },
         {
           "src": "samples/table/gu/08.jpg",
@@ -2002,54 +1468,6 @@
           "width": 630,
           "height": 810,
           "id": "table-hi-4"
-        },
-        {
-          "src": "samples/table/hi/05.jpg",
-          "thumb": "samples/table/hi/05.thumb.jpg",
-          "source_url": "tables_selected/hindi/GUIDEHindi_10.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_hindi_GUIDEHindi_10",
-          "sha256": "d58b45f5e9af6607823ce21b28bde5ba2441e5f89d2f372b7c9840f6325f5e69",
-          "width": 1701,
-          "height": 2386,
-          "id": "table-hi-5"
-        },
-        {
-          "src": "samples/table/hi/06.jpg",
-          "thumb": "samples/table/hi/06.thumb.jpg",
-          "source_url": "tables_selected/hindi/GUIDEHindi_17.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_hindi_GUIDEHindi_17",
-          "sha256": "3846f0b5b1d80a69a0ac6b0791f198dfcd5ede63348eecf3a7f92b5f2f64af86",
-          "width": 1701,
-          "height": 2386,
-          "id": "table-hi-6"
-        },
-        {
-          "src": "samples/table/hi/07.jpg",
-          "thumb": "samples/table/hi/07.thumb.jpg",
-          "source_url": "tables_selected/hindi/GUIDEHindi_18.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_hindi_GUIDEHindi_18",
-          "sha256": "04839257a5b116e5abca018abe7c7fb7f440b0911be442ba12c7451a9a71a149",
-          "width": 1701,
-          "height": 2386,
-          "id": "table-hi-7"
-        },
-        {
-          "src": "samples/table/hi/08.jpg",
-          "thumb": "samples/table/hi/08.thumb.jpg",
-          "source_url": "tables_selected/hindi/MSME Report_August 2022_Hindi_18.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_hindi_MSME Report_August 2022_Hindi_18",
-          "sha256": "96f8c72902a995537a05c9da96d5fc20fc3812b8cc66a7d8f8dcf6961b94d279",
-          "width": 1696,
-          "height": 2096,
-          "id": "table-hi-8"
         },
         {
           "src": "samples/table/hi/09.jpg",
@@ -2164,42 +1582,6 @@
           "id": "table-ml-2"
         },
         {
-          "src": "samples/table/ml/03.jpg",
-          "thumb": "samples/table/ml/03.thumb.jpg",
-          "source_url": "tables_selected/malayalam/FinancialLiteracyGuide-Malayalam_10.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_malayalam_FinancialLiteracyGuide-Malayalam_10",
-          "sha256": "0f5da8efe6d6669496e3d4733bbe84eb820b3706249061f6c4d54f39314f665d",
-          "width": 1787,
-          "height": 2584,
-          "id": "table-ml-3"
-        },
-        {
-          "src": "samples/table/ml/04.jpg",
-          "thumb": "samples/table/ml/04.thumb.jpg",
-          "source_url": "tables_selected/malayalam/FinancialLiteracyGuide-Malayalam_17.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_malayalam_FinancialLiteracyGuide-Malayalam_17",
-          "sha256": "edb584342b304fc2cbf4157cecaa175b48111b66263f5b73da4f01de2ae87448",
-          "width": 1787,
-          "height": 2584,
-          "id": "table-ml-4"
-        },
-        {
-          "src": "samples/table/ml/05.jpg",
-          "thumb": "samples/table/ml/05.thumb.jpg",
-          "source_url": "tables_selected/malayalam/FinancialLiteracyGuide-Malayalam_18.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_malayalam_FinancialLiteracyGuide-Malayalam_18",
-          "sha256": "1fc2749caacc55533840eeeceaf6f0e99dfae59402d7fe458caeaff521d37dc4",
-          "width": 1787,
-          "height": 2584,
-          "id": "table-ml-5"
-        },
-        {
           "src": "samples/table/ml/06.jpg",
           "thumb": "samples/table/ml/06.thumb.jpg",
           "source_url": "tables_selected/malayalam/MSME Report_August 2022 Malayalam_18.jpg",
@@ -2224,117 +1606,7 @@
           "id": "table-ml-7"
         }
       ],
-      "mr": [
-        {
-          "src": "samples/table/mr/01.jpg",
-          "thumb": "samples/table/mr/01.thumb.jpg",
-          "source_url": "tables_selected/marathi/FinancialLiteracyGuide-Marathi_10.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_marathi_FinancialLiteracyGuide-Marathi_10",
-          "sha256": "e2cdf236015b09d3ba1eddc9ee33e9d6f728589616430e414058ab99310b0aba",
-          "width": 1806,
-          "height": 2573,
-          "id": "table-mr-1"
-        },
-        {
-          "src": "samples/table/mr/02.jpg",
-          "thumb": "samples/table/mr/02.thumb.jpg",
-          "source_url": "tables_selected/marathi/FinancialLiteracyGuide-Marathi_17.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_marathi_FinancialLiteracyGuide-Marathi_17",
-          "sha256": "72bbfd6c1131ee76c3c606d4d3a34824461931118b7ac4d428da167abfa660b4",
-          "width": 1806,
-          "height": 2573,
-          "id": "table-mr-2"
-        },
-        {
-          "src": "samples/table/mr/03.jpg",
-          "thumb": "samples/table/mr/03.thumb.jpg",
-          "source_url": "tables_selected/marathi/FinancialLiteracyGuide-Marathi_18.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_marathi_FinancialLiteracyGuide-Marathi_18",
-          "sha256": "17a56c496cab186edf707e82054399a4f323bbc64cc6883814b43a61de6b432b",
-          "width": 1806,
-          "height": 2573,
-          "id": "table-mr-3"
-        },
-        {
-          "src": "samples/table/mr/04.jpg",
-          "thumb": "samples/table/mr/04.thumb.jpg",
-          "source_url": "tables_selected/marathi/MSME Report_August 2022_Marathi final_18.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_marathi_MSME Report_August 2022_Marathi final_18",
-          "sha256": "e8493207e6d568d98cc1236ce6e1f6634d5e51740a74ff6ec86dac0a4b6f93f8",
-          "width": 1696,
-          "height": 2096,
-          "id": "table-mr-4"
-        },
-        {
-          "src": "samples/table/mr/05.jpg",
-          "thumb": "samples/table/mr/05.thumb.jpg",
-          "source_url": "tables_selected/marathi/MSME Report_August 2022_Marathi final_21.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_marathi_MSME Report_August 2022_Marathi final_21",
-          "sha256": "cf36c02c042c150f812eee71b164866e4a0a25a3b38229427bfd1daf2b520ee1",
-          "width": 1696,
-          "height": 2096,
-          "id": "table-mr-5"
-        }
-      ],
       "ta": [
-        {
-          "src": "samples/table/ta/01.jpg",
-          "thumb": "samples/table/ta/01.thumb.jpg",
-          "source_url": "AnnualReport_Tamil_9325.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "AnnualReport_Tamil_9325",
-          "sha256": "ccd2b45bdab7668cfcab1eef48ee69ac77fe280b85dee88897095d0126030b81",
-          "width": 595,
-          "height": 841,
-          "id": "table-ta-1"
-        },
-        {
-          "src": "samples/table/ta/02.jpg",
-          "thumb": "samples/table/ta/02.thumb.jpg",
-          "source_url": "tables_selected/tamil/FinancialLiteracyGuide-Tamil_10.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_tamil_FinancialLiteracyGuide-Tamil_10",
-          "sha256": "cfb42858dc680778a1a1a152e94d6fa33cfffb0795cd8d932e21a177baa79aac",
-          "width": 1700,
-          "height": 2441,
-          "id": "table-ta-2"
-        },
-        {
-          "src": "samples/table/ta/03.jpg",
-          "thumb": "samples/table/ta/03.thumb.jpg",
-          "source_url": "tables_selected/tamil/FinancialLiteracyGuide-Tamil_17.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_tamil_FinancialLiteracyGuide-Tamil_17",
-          "sha256": "e2ffa356cde6893b443fb508a7e5382436cf2ca33a016a35dc9184b63821585d",
-          "width": 1700,
-          "height": 2441,
-          "id": "table-ta-3"
-        },
-        {
-          "src": "samples/table/ta/04.jpg",
-          "thumb": "samples/table/ta/04.thumb.jpg",
-          "source_url": "tables_selected/tamil/FinancialLiteracyGuide-Tamil_18.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_tamil_FinancialLiteracyGuide-Tamil_18",
-          "sha256": "f1a932787fbd3cef627f3eed82969714162fa2b1ca4b2a117af2c4ee2fecb397",
-          "width": 1700,
-          "height": 2441,
-          "id": "table-ta-4"
-        },
         {
           "src": "samples/table/ta/05.jpg",
           "thumb": "samples/table/ta/05.thumb.jpg",
@@ -2396,30 +1668,6 @@
           "width": 576,
           "height": 810,
           "id": "table-te-3"
-        },
-        {
-          "src": "samples/table/te/04.jpg",
-          "thumb": "samples/table/te/04.thumb.jpg",
-          "source_url": "tables_selected/telugu/Financial_Guide_Telugu_10.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_telugu_Financial_Guide_Telugu_10",
-          "sha256": "f1f323a15ed2d859b7482ebb64554501c0ff34f5686f6b2eebdc7c465993fb68",
-          "width": 1775,
-          "height": 2264,
-          "id": "table-te-4"
-        },
-        {
-          "src": "samples/table/te/05.jpg",
-          "thumb": "samples/table/te/05.thumb.jpg",
-          "source_url": "tables_selected/telugu/Financial_Guide_Telugu_17.jpg",
-          "modality": "printed",
-          "cropped": false,
-          "sample_id": "tables_selected_telugu_Financial_Guide_Telugu_17",
-          "sha256": "af0991fb89b17dd756e88865282bad53239591f3b8c9b1ec8ca0aad7d7333c9e",
-          "width": 1775,
-          "height": 2264,
-          "id": "table-te-5"
         },
         {
           "src": "samples/table/te/06.jpg",
