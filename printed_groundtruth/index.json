@@ -1,0 +1,555 @@
+{
+  "model": "shashiocr",
+  "endpoint": "https://ilocr.iiit.ac.in/ocr/infer",
+  "generated": "2026-12-02",
+  "note": "Raw shashiocr output for the printed reference samples; not hand-corrected.",
+  "pages": [
+    {
+      "lang": "bn",
+      "src": "samples/printed/bn/06.jpg",
+      "sample_id": "printed_selected_bengali_1-BENGALI_1",
+      "text": "printed_groundtruth/bn/06.txt",
+      "characters": 767,
+      "requests": 1,
+      "seconds": 85.2
+    },
+    {
+      "lang": "bn",
+      "src": "samples/printed/bn/07.jpg",
+      "sample_id": "printed_selected_bengali_FinancialLiteracyGuide-Bengali_15",
+      "text": "printed_groundtruth/bn/07.txt",
+      "characters": 886,
+      "requests": 1,
+      "seconds": 89.9
+    },
+    {
+      "lang": "bn",
+      "src": "samples/printed/bn/08.jpg",
+      "sample_id": "printed_selected_bengali_FinancialLiteracyGuide-Bengali_16",
+      "text": "printed_groundtruth/bn/08.txt",
+      "characters": 1607,
+      "requests": 1,
+      "seconds": 120.9
+    },
+    {
+      "lang": "bn",
+      "src": "samples/printed/bn/09.jpg",
+      "sample_id": "printed_selected_bengali_FinancialLiteracyGuide-Bengali_26",
+      "text": "printed_groundtruth/bn/09.txt",
+      "characters": 1230,
+      "requests": 1,
+      "seconds": 68.8
+    },
+    {
+      "lang": "bn",
+      "src": "samples/printed/bn/10.jpg",
+      "sample_id": "printed_selected_bengali_FinancialLiteracyGuide-Bengali_29",
+      "text": "printed_groundtruth/bn/10.txt",
+      "characters": 1269
+    },
+    {
+      "lang": "bn",
+      "src": "samples/printed/bn/11.jpg",
+      "sample_id": "printed_selected_bengali_FinancialLiteracyGuide-Bengali_36",
+      "text": "printed_groundtruth/bn/11.txt",
+      "characters": 333
+    },
+    {
+      "lang": "bn",
+      "src": "samples/printed/bn/12.jpg",
+      "sample_id": "printed_selected_bengali_MSME Report_August 2022_Bengali Final_5",
+      "text": "printed_groundtruth/bn/12.txt",
+      "characters": 2462,
+      "requests": 1,
+      "seconds": 169.6
+    },
+    {
+      "lang": "bn",
+      "src": "samples/printed/bn/13.jpg",
+      "sample_id": "printed_selected_bengali_MSME Report_August 2022_Bengali Final_9",
+      "text": "printed_groundtruth/bn/13.txt",
+      "characters": 631,
+      "requests": 1,
+      "seconds": 39.9
+    },
+    {
+      "lang": "bn",
+      "src": "samples/printed/bn/14.jpg",
+      "sample_id": "printed_selected_bengali_MSME Report_August 2022_Bengali Final_14",
+      "text": "printed_groundtruth/bn/14.txt",
+      "characters": 1677,
+      "requests": 1,
+      "seconds": 105.8
+    },
+    {
+      "lang": "gu",
+      "src": "samples/printed/gu/06.jpg",
+      "sample_id": "printed_selected_gujarati_1-GUJARATI_1",
+      "text": "printed_groundtruth/gu/06.txt",
+      "characters": 784,
+      "requests": 5,
+      "seconds": 222.8
+    },
+    {
+      "lang": "gu",
+      "src": "samples/printed/gu/07.jpg",
+      "sample_id": "printed_selected_gujarati_financialliteracyGuide-Gujarati_15",
+      "text": "printed_groundtruth/gu/07.txt",
+      "characters": 752
+    },
+    {
+      "lang": "gu",
+      "src": "samples/printed/gu/08.jpg",
+      "sample_id": "printed_selected_gujarati_financialliteracyGuide-Gujarati_16",
+      "text": "printed_groundtruth/gu/08.txt",
+      "characters": 914,
+      "requests": 1,
+      "seconds": 105.3
+    },
+    {
+      "lang": "gu",
+      "src": "samples/printed/gu/09.jpg",
+      "sample_id": "printed_selected_gujarati_financialliteracyGuide-Gujarati_26",
+      "text": "printed_groundtruth/gu/09.txt",
+      "characters": 1086,
+      "requests": 1,
+      "seconds": 93.8
+    },
+    {
+      "lang": "gu",
+      "src": "samples/printed/gu/10.jpg",
+      "sample_id": "printed_selected_gujarati_financialliteracyGuide-Gujarati_29",
+      "text": "printed_groundtruth/gu/10.txt",
+      "characters": 1144,
+      "requests": 1,
+      "seconds": 95.5
+    },
+    {
+      "lang": "gu",
+      "src": "samples/printed/gu/11.jpg",
+      "sample_id": "printed_selected_gujarati_financialliteracyGuide-Gujarati_36",
+      "text": "printed_groundtruth/gu/11.txt",
+      "characters": 276,
+      "requests": 5,
+      "seconds": 349.1
+    },
+    {
+      "lang": "gu",
+      "src": "samples/printed/gu/12.jpg",
+      "sample_id": "printed_selected_gujarati_MSME Report_August 2022_Gujarati_5",
+      "text": "printed_groundtruth/gu/12.txt",
+      "characters": 2197,
+      "requests": 1,
+      "seconds": 205.1
+    },
+    {
+      "lang": "gu",
+      "src": "samples/printed/gu/13.jpg",
+      "sample_id": "printed_selected_gujarati_MSME Report_August 2022_Gujarati_9",
+      "text": "printed_groundtruth/gu/13.txt",
+      "characters": 1078,
+      "requests": 1,
+      "seconds": 92.6
+    },
+    {
+      "lang": "gu",
+      "src": "samples/printed/gu/14.jpg",
+      "sample_id": "printed_selected_gujarati_MSME Report_August 2022_Gujarati_14",
+      "text": "printed_groundtruth/gu/14.txt",
+      "characters": 3317
+    },
+    {
+      "lang": "hi",
+      "src": "samples/printed/hi/06.jpg",
+      "sample_id": "printed_selected_hindi_1-HINDI_1",
+      "text": "printed_groundtruth/hi/06.txt",
+      "characters": 727
+    },
+    {
+      "lang": "hi",
+      "src": "samples/printed/hi/07.jpg",
+      "sample_id": "printed_selected_hindi_GUIDEHindi_15",
+      "text": "printed_groundtruth/hi/07.txt",
+      "characters": 4085
+    },
+    {
+      "lang": "hi",
+      "src": "samples/printed/hi/08.jpg",
+      "sample_id": "printed_selected_hindi_GUIDEHindi_16",
+      "text": "printed_groundtruth/hi/08.txt",
+      "characters": 1047
+    },
+    {
+      "lang": "hi",
+      "src": "samples/printed/hi/09.jpg",
+      "sample_id": "printed_selected_hindi_GUIDEHindi_26",
+      "text": "printed_groundtruth/hi/09.txt",
+      "characters": 1258,
+      "requests": 5,
+      "seconds": 401.9
+    },
+    {
+      "lang": "hi",
+      "src": "samples/printed/hi/10.jpg",
+      "sample_id": "printed_selected_hindi_GUIDEHindi_29",
+      "text": "printed_groundtruth/hi/10.txt",
+      "characters": 1390,
+      "requests": 9,
+      "seconds": 152.0
+    },
+    {
+      "lang": "hi",
+      "src": "samples/printed/hi/11.jpg",
+      "sample_id": "printed_selected_hindi_GUIDEHindi_36",
+      "text": "printed_groundtruth/hi/11.txt",
+      "characters": 3133,
+      "requests": 1,
+      "seconds": 344.2
+    },
+    {
+      "lang": "hi",
+      "src": "samples/printed/hi/12.jpg",
+      "sample_id": "printed_selected_hindi_MSME Report_August 2022_Hindi_5",
+      "text": "printed_groundtruth/hi/12.txt",
+      "characters": 2626,
+      "requests": 1,
+      "seconds": 171.8
+    },
+    {
+      "lang": "hi",
+      "src": "samples/printed/hi/13.jpg",
+      "sample_id": "printed_selected_hindi_MSME Report_August 2022_Hindi_9",
+      "text": "printed_groundtruth/hi/13.txt",
+      "characters": 647,
+      "requests": 1,
+      "seconds": 126.5
+    },
+    {
+      "lang": "hi",
+      "src": "samples/printed/hi/14.jpg",
+      "sample_id": "printed_selected_hindi_MSME Report_August 2022_Hindi_14",
+      "text": "printed_groundtruth/hi/14.txt",
+      "characters": 5751,
+      "requests": 13,
+      "seconds": 789.9
+    },
+    {
+      "lang": "ml",
+      "src": "samples/printed/ml/06.jpg",
+      "sample_id": "printed_selected_malayalam_1-MALAYALAM_1",
+      "text": "printed_groundtruth/ml/06.txt",
+      "characters": 841,
+      "requests": 1,
+      "seconds": 81.1
+    },
+    {
+      "lang": "ml",
+      "src": "samples/printed/ml/07.jpg",
+      "sample_id": "printed_selected_malayalam_FinancialLiteracyGuide-Malayalam_15",
+      "text": "printed_groundtruth/ml/07.txt",
+      "characters": 952,
+      "requests": 1,
+      "seconds": 84.6
+    },
+    {
+      "lang": "ml",
+      "src": "samples/printed/ml/08.jpg",
+      "sample_id": "printed_selected_malayalam_FinancialLiteracyGuide-Malayalam_16",
+      "text": "printed_groundtruth/ml/08.txt",
+      "characters": 1333,
+      "requests": 1,
+      "seconds": 117.2
+    },
+    {
+      "lang": "ml",
+      "src": "samples/printed/ml/09.jpg",
+      "sample_id": "printed_selected_malayalam_FinancialLiteracyGuide-Malayalam_26",
+      "text": "printed_groundtruth/ml/09.txt",
+      "characters": 1219,
+      "requests": 1,
+      "seconds": 104.3
+    },
+    {
+      "lang": "ml",
+      "src": "samples/printed/ml/10.jpg",
+      "sample_id": "printed_selected_malayalam_FinancialLiteracyGuide-Malayalam_29",
+      "text": "printed_groundtruth/ml/10.txt",
+      "characters": 1438,
+      "requests": 1,
+      "seconds": 121.6
+    },
+    {
+      "lang": "ml",
+      "src": "samples/printed/ml/11.jpg",
+      "sample_id": "printed_selected_malayalam_FinancialLiteracyGuide-Malayalam_36",
+      "text": "printed_groundtruth/ml/11.txt",
+      "characters": 85,
+      "requests": 1,
+      "seconds": 20.3
+    },
+    {
+      "lang": "ml",
+      "src": "samples/printed/ml/12.jpg",
+      "sample_id": "printed_selected_malayalam_MSME Report_August 2022 Malayalam_5",
+      "text": "printed_groundtruth/ml/12.txt",
+      "characters": 3074
+    },
+    {
+      "lang": "ml",
+      "src": "samples/printed/ml/13.jpg",
+      "sample_id": "printed_selected_malayalam_MSME Report_August 2022 Malayalam_9",
+      "text": "printed_groundtruth/ml/13.txt",
+      "characters": 1286
+    },
+    {
+      "lang": "ml",
+      "src": "samples/printed/ml/14.jpg",
+      "sample_id": "printed_selected_malayalam_MSME Report_August 2022 Malayalam_14",
+      "text": "printed_groundtruth/ml/14.txt",
+      "characters": 2319,
+      "requests": 1,
+      "seconds": 201.4
+    },
+    {
+      "lang": "mr",
+      "src": "samples/printed/mr/06.jpg",
+      "sample_id": "printed_selected_marathi_1-MARATHI_1",
+      "text": "printed_groundtruth/mr/06.txt",
+      "characters": 692,
+      "requests": 1,
+      "seconds": 61.3
+    },
+    {
+      "lang": "mr",
+      "src": "samples/printed/mr/07.jpg",
+      "sample_id": "printed_selected_marathi_FinancialLiteracyGuide-Marathi_15",
+      "text": "printed_groundtruth/mr/07.txt",
+      "characters": 822,
+      "requests": 1,
+      "seconds": 68.8
+    },
+    {
+      "lang": "mr",
+      "src": "samples/printed/mr/08.jpg",
+      "sample_id": "printed_selected_marathi_FinancialLiteracyGuide-Marathi_16",
+      "text": "printed_groundtruth/mr/08.txt",
+      "characters": 1106,
+      "requests": 5,
+      "seconds": 224.0
+    },
+    {
+      "lang": "mr",
+      "src": "samples/printed/mr/09.jpg",
+      "sample_id": "printed_selected_marathi_FinancialLiteracyGuide-Marathi_26",
+      "text": "printed_groundtruth/mr/09.txt",
+      "characters": 1388,
+      "requests": 1,
+      "seconds": 102.2
+    },
+    {
+      "lang": "mr",
+      "src": "samples/printed/mr/10.jpg",
+      "sample_id": "printed_selected_marathi_FinancialLiteracyGuide-Marathi_29",
+      "text": "printed_groundtruth/mr/10.txt",
+      "characters": 1508,
+      "requests": 5,
+      "seconds": 420.9
+    },
+    {
+      "lang": "mr",
+      "src": "samples/printed/mr/11.jpg",
+      "sample_id": "printed_selected_marathi_FinancialLiteracyGuide-Marathi_36",
+      "text": "printed_groundtruth/mr/11.txt",
+      "characters": 165
+    },
+    {
+      "lang": "mr",
+      "src": "samples/printed/mr/12.jpg",
+      "sample_id": "printed_selected_marathi_MSME Report_August 2022_Marathi final_5",
+      "text": "printed_groundtruth/mr/12.txt",
+      "characters": 2533,
+      "requests": 1,
+      "seconds": 172.2
+    },
+    {
+      "lang": "mr",
+      "src": "samples/printed/mr/13.jpg",
+      "sample_id": "printed_selected_marathi_MSME Report_August 2022_Marathi final_9",
+      "text": "printed_groundtruth/mr/13.txt",
+      "characters": 1083,
+      "requests": 5,
+      "seconds": 364.9
+    },
+    {
+      "lang": "mr",
+      "src": "samples/printed/mr/14.jpg",
+      "sample_id": "printed_selected_marathi_MSME Report_August 2022_Marathi final_14",
+      "text": "printed_groundtruth/mr/14.txt",
+      "characters": 1795,
+      "requests": 1,
+      "seconds": 130.5
+    },
+    {
+      "lang": "ta",
+      "src": "samples/printed/ta/06.jpg",
+      "sample_id": "printed_selected_tamil_1-TAMIL_1",
+      "text": "printed_groundtruth/ta/06.txt",
+      "characters": 890,
+      "requests": 1,
+      "seconds": 79.3
+    },
+    {
+      "lang": "ta",
+      "src": "samples/printed/ta/07.jpg",
+      "sample_id": "printed_selected_tamil_FinancialLiteracyGuide-Tamil_15",
+      "text": "printed_groundtruth/ta/07.txt",
+      "characters": 941,
+      "requests": 1,
+      "seconds": 68.7
+    },
+    {
+      "lang": "ta",
+      "src": "samples/printed/ta/08.jpg",
+      "sample_id": "printed_selected_tamil_FinancialLiteracyGuide-Tamil_16",
+      "text": "printed_groundtruth/ta/08.txt",
+      "characters": 1238,
+      "requests": 1,
+      "seconds": 79.9
+    },
+    {
+      "lang": "ta",
+      "src": "samples/printed/ta/09.jpg",
+      "sample_id": "printed_selected_tamil_FinancialLiteracyGuide-Tamil_26",
+      "text": "printed_groundtruth/ta/09.txt",
+      "characters": 1332,
+      "requests": 1,
+      "seconds": 86.6
+    },
+    {
+      "lang": "ta",
+      "src": "samples/printed/ta/10.jpg",
+      "sample_id": "printed_selected_tamil_FinancialLiteracyGuide-Tamil_29",
+      "text": "printed_groundtruth/ta/10.txt",
+      "characters": 1353,
+      "requests": 1,
+      "seconds": 89.1
+    },
+    {
+      "lang": "ta",
+      "src": "samples/printed/ta/11.jpg",
+      "sample_id": "printed_selected_tamil_FinancialLiteracyGuide-Tamil_36",
+      "text": "printed_groundtruth/ta/11.txt",
+      "characters": 85,
+      "requests": 1,
+      "seconds": 21.3
+    },
+    {
+      "lang": "ta",
+      "src": "samples/printed/ta/12.jpg",
+      "sample_id": "printed_selected_tamil_MSME Report_August 2022 - Tamil_5",
+      "text": "printed_groundtruth/ta/12.txt",
+      "characters": 2926,
+      "requests": 1,
+      "seconds": 197.5
+    },
+    {
+      "lang": "ta",
+      "src": "samples/printed/ta/13.jpg",
+      "sample_id": "printed_selected_tamil_MSME Report_August 2022 - Tamil_9",
+      "text": "printed_groundtruth/ta/13.txt",
+      "characters": 859,
+      "requests": 1,
+      "seconds": 65.6
+    },
+    {
+      "lang": "ta",
+      "src": "samples/printed/ta/14.jpg",
+      "sample_id": "printed_selected_tamil_MSME Report_August 2022 - Tamil_14",
+      "text": "printed_groundtruth/ta/14.txt",
+      "characters": 1898,
+      "requests": 1,
+      "seconds": 130.9
+    },
+    {
+      "lang": "te",
+      "src": "samples/printed/te/06.jpg",
+      "sample_id": "printed_selected_telugu_1-TELEGU_1",
+      "text": "printed_groundtruth/te/06.txt",
+      "characters": 768,
+      "requests": 1,
+      "seconds": 94.9
+    },
+    {
+      "lang": "te",
+      "src": "samples/printed/te/07.jpg",
+      "sample_id": "printed_selected_telugu_Financial_Guide_Telugu_15",
+      "text": "printed_groundtruth/te/07.txt",
+      "characters": 988,
+      "requests": 1,
+      "seconds": 92.2
+    },
+    {
+      "lang": "te",
+      "src": "samples/printed/te/08.jpg",
+      "sample_id": "printed_selected_telugu_Financial_Guide_Telugu_16",
+      "text": "printed_groundtruth/te/08.txt",
+      "characters": 1435,
+      "requests": 1,
+      "seconds": 148.8
+    },
+    {
+      "lang": "te",
+      "src": "samples/printed/te/09.jpg",
+      "sample_id": "printed_selected_telugu_Financial_Guide_Telugu_26",
+      "text": "printed_groundtruth/te/09.txt",
+      "characters": 1427,
+      "requests": 1,
+      "seconds": 148.3
+    },
+    {
+      "lang": "te",
+      "src": "samples/printed/te/10.jpg",
+      "sample_id": "printed_selected_telugu_Financial_Guide_Telugu_29",
+      "text": "printed_groundtruth/te/10.txt",
+      "characters": 1367,
+      "requests": 1,
+      "seconds": 129.0
+    },
+    {
+      "lang": "te",
+      "src": "samples/printed/te/11.jpg",
+      "sample_id": "printed_selected_telugu_Financial_Guide_Telugu_34",
+      "text": "printed_groundtruth/te/11.txt",
+      "characters": 98,
+      "requests": 1,
+      "seconds": 24.3
+    },
+    {
+      "lang": "te",
+      "src": "samples/printed/te/12.jpg",
+      "sample_id": "printed_selected_telugu_MSME Report_August 2022_Telugu_5",
+      "text": "printed_groundtruth/te/12.txt",
+      "characters": 2759,
+      "requests": 1,
+      "seconds": 239.9
+    },
+    {
+      "lang": "te",
+      "src": "samples/printed/te/13.jpg",
+      "sample_id": "printed_selected_telugu_MSME Report_August 2022_Telugu_9",
+      "text": "printed_groundtruth/te/13.txt",
+      "characters": 747,
+      "requests": 1,
+      "seconds": 77.4
+    },
+    {
+      "lang": "te",
+      "src": "samples/printed/te/14.jpg",
+      "sample_id": "printed_selected_telugu_MSME Report_August 2022_Telugu_14",
+      "text": "printed_groundtruth/te/14.txt",
+      "characters": 1252,
+      "requests": 1,
+      "seconds": 210.1
+    }
+  ]
+}

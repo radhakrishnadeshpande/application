@@ -14,7 +14,8 @@
           "sha256": "b099b03ac90011b122f90931da0a512fb111cf586391928a64bd42dd1aa9d03e",
           "width": 1700,
           "height": 2200,
-          "id": "printed-bn-6"
+          "id": "printed-bn-6",
+          "text": "printed_groundtruth/bn/06.txt"
         },
         {
           "src": "samples/printed/bn/07.jpg",
@@ -25,7 +26,8 @@
           "sha256": "2775effa4c8225cbbf159fa2536a63743257a1a433455ead58b877aa03f4b884",
           "width": 1803,
           "height": 2534,
-          "id": "printed-bn-7"
+          "id": "printed-bn-7",
+          "text": "printed_groundtruth/bn/07.txt"
         },
         {
           "src": "samples/printed/bn/08.jpg",
@@ -36,7 +38,8 @@
           "sha256": "79d7bf578c0063cfbb965c8905e27232a6c96b2f53ee0e0fa131d2818c9ccd81",
           "width": 1803,
           "height": 2534,
-          "id": "printed-bn-8"
+          "id": "printed-bn-8",
+          "text": "printed_groundtruth/bn/08.txt"
         },
         {
           "src": "samples/printed/bn/09.jpg",
@@ -47,7 +50,8 @@
           "sha256": "5125aa2dd534ec9f6b87eaaf4de29c3c8e039b9f8358734a8852a2f07802a824",
           "width": 1803,
           "height": 2534,
-          "id": "printed-bn-9"
+          "id": "printed-bn-9",
+          "text": "printed_groundtruth/bn/09.txt"
         },
         {
           "src": "samples/printed/bn/10.jpg",
@@ -58,7 +62,8 @@
           "sha256": "ac7d53d56c20f7b3a7ae557f0211f2ecfd065bb73eb0ad022081055987537c29",
           "width": 1803,
           "height": 2534,
-          "id": "printed-bn-10"
+          "id": "printed-bn-10",
+          "text": "printed_groundtruth/bn/10.txt"
         },
         {
           "src": "samples/printed/bn/11.jpg",
@@ -69,7 +74,8 @@
           "sha256": "1fd6797ea227561b1cb5c3038afb6fbab138a5142bac13f900fb0d0c2eaa0aa4",
           "width": 1806,
           "height": 2534,
-          "id": "printed-bn-11"
+          "id": "printed-bn-11",
+          "text": "printed_groundtruth/bn/11.txt"
         },
         {
           "src": "samples/printed/bn/12.jpg",
@@ -80,7 +86,8 @@
           "sha256": "add6428a749c788cc7790d7632a159c72e47bf1c8231641bab981b78131d34f6",
           "width": 1696,
           "height": 2096,
-          "id": "printed-bn-12"
+          "id": "printed-bn-12",
+          "text": "printed_groundtruth/bn/12.txt"
         },
         {
           "src": "samples/printed/bn/13.jpg",
@@ -91,7 +98,8 @@
           "sha256": "feae243c3409fd58cb8b29fc170d71d84f608af809c1142837eb58dd32c6e614",
           "width": 1696,
           "height": 2096,
-          "id": "printed-bn-13"
+          "id": "printed-bn-13",
+          "text": "printed_groundtruth/bn/13.txt"
         },
         {
           "src": "samples/printed/bn/14.jpg",
@@ -102,7 +110,8 @@
           "sha256": "55fed252f6dccd5824e8afbf0139928e41a4cf77a00f91fd89fad53e0505a64d",
           "width": 1696,
           "height": 2096,
-          "id": "printed-bn-14"
+          "id": "printed-bn-14",
+          "text": "printed_groundtruth/bn/14.txt"
         }
       ],
       "gu": [
@@ -115,7 +124,8 @@
           "sha256": "1228943982c3432ca11e7d5cd8ea02b61eea1767b35bea8aede2a2647bec34b4",
           "width": 1700,
           "height": 2200,
-          "id": "printed-gu-6"
+          "id": "printed-gu-6",
+          "text": "printed_groundtruth/gu/06.txt"
         },
         {
           "src": "samples/printed/gu/07.jpg",
@@ -126,7 +136,8 @@
           "sha256": "db9a4f63f7a67871191b0e829c5120e4170596d98546a92cb5624f8a62ff4d34",
           "width": 1806,
           "height": 2534,
-          "id": "printed-gu-7"
+          "id": "printed-gu-7",
+          "text": "printed_groundtruth/gu/07.txt"
         },
         {
           "src": "samples/printed/gu/08.jpg",
@@ -137,7 +148,8 @@
           "sha256": "d36566261599893626390498177bb5f1bd259267cab989006fc2bfabb1cde205",
           "width": 1806,
           "height": 2534,
-          "id": "printed-gu-8"
+          "id": "printed-gu-8",
+          "text": "printed_groundtruth/gu/08.txt"
         },
         {
           "src": "samples/printed/gu/09.jpg",
@@ -148,7 +160,8 @@
           "sha256": "a00ba622810e6a042fb75730db3b0b5c3b43d4bc1a3225e4d0638037d24f6384",
           "width": 1806,
           "height": 2534,
-          "id": "printed-gu-9"
+          "id": "printed-gu-9",
+          "text": "printed_groundtruth/gu/09.txt"
         },
         {
           "src": "samples/printed/gu/10.jpg",
@@ -159,7 +172,8 @@
           "sha256": "91aa3b9aa198df9204651009386d03159ab42f484cea658973eeb24b67844df5",
           "width": 1806,
           "height": 2534,
-          "id": "printed-gu-10"
+          "id": "printed-gu-10",
+          "text": "printed_groundtruth/gu/10.txt"
         },
         {
           "src": "samples/printed/gu/11.jpg",
@@ -170,7 +184,8 @@
           "sha256": "e1e1d3d9ce7528c5a372127c1ea14ba221e4b3c63c7a89496a75e4b1aa3e66dc",
           "width": 1806,
           "height": 2534,
-          "id": "printed-gu-11"
+          "id": "printed-gu-11",
+          "text": "printed_groundtruth/gu/11.txt"
         },
         {
           "src": "samples/printed/gu/12.jpg",
@@ -181,7 +196,8 @@
           "sha256": "18935f590a8467d4eee6093e63c06ff78dc6366eb158f4f0c626db4d89271053",
           "width": 1696,
           "height": 2096,
-          "id": "printed-gu-12"
+          "id": "printed-gu-12",
+          "text": "printed_groundtruth/gu/12.txt"
         },
         {
           "src": "samples/printed/gu/13.jpg",
@@ -192,7 +208,8 @@
           "sha256": "3937cdc710a7ae50bf8987a8b123f755f6186070a5277d7035f4f5098b55db8e",
           "width": 1696,
           "height": 2096,
-          "id": "printed-gu-13"
+          "id": "printed-gu-13",
+          "text": "printed_groundtruth/gu/13.txt"
         },
         {
           "src": "samples/printed/gu/14.jpg",
@@ -203,7 +220,8 @@
           "sha256": "e33d393e84b9990bcc38d5f22f3fe145fb01da15f44c50be243bcc4a182e27a8",
           "width": 1696,
           "height": 2096,
-          "id": "printed-gu-14"
+          "id": "printed-gu-14",
+          "text": "printed_groundtruth/gu/14.txt"
         }
       ],
       "hi": [
@@ -216,7 +234,8 @@
           "sha256": "c6f9a04b6d81e0aa66fa24ebfe4fbe79011ad6d9e94f133ea962d70d1759e0fc",
           "width": 1700,
           "height": 2200,
-          "id": "printed-hi-6"
+          "id": "printed-hi-6",
+          "text": "printed_groundtruth/hi/06.txt"
         },
         {
           "src": "samples/printed/hi/07.jpg",
@@ -227,7 +246,8 @@
           "sha256": "2e658c1bc240f30c9ad1d850049c135a216a268965ee349a7bdc521230738d55",
           "width": 1701,
           "height": 2386,
-          "id": "printed-hi-7"
+          "id": "printed-hi-7",
+          "text": "printed_groundtruth/hi/07.txt"
         },
         {
           "src": "samples/printed/hi/08.jpg",
@@ -238,7 +258,8 @@
           "sha256": "22fedd095ea6b731d81709791e543ceeef6427d375582dd964ccf4442bd3fed8",
           "width": 1701,
           "height": 2386,
-          "id": "printed-hi-8"
+          "id": "printed-hi-8",
+          "text": "printed_groundtruth/hi/08.txt"
         },
         {
           "src": "samples/printed/hi/09.jpg",
@@ -249,7 +270,8 @@
           "sha256": "cba53302ea0a159fc86036aeeacf8b5edc75a5547c22e3fbc09f65692e95cdd6",
           "width": 1701,
           "height": 2386,
-          "id": "printed-hi-9"
+          "id": "printed-hi-9",
+          "text": "printed_groundtruth/hi/09.txt"
         },
         {
           "src": "samples/printed/hi/10.jpg",
@@ -260,7 +282,8 @@
           "sha256": "64d96f548b29619f732f3a48854520eb1f31eee1bd3f0be89bd68eca56eb5dc2",
           "width": 1701,
           "height": 2386,
-          "id": "printed-hi-10"
+          "id": "printed-hi-10",
+          "text": "printed_groundtruth/hi/10.txt"
         },
         {
           "src": "samples/printed/hi/11.jpg",
@@ -271,7 +294,8 @@
           "sha256": "c711f9897bfc0937ff596e4c19104f4329bcff809cee0854fe65bc417f890493",
           "width": 3600,
           "height": 2500,
-          "id": "printed-hi-11"
+          "id": "printed-hi-11",
+          "text": "printed_groundtruth/hi/11.txt"
         },
         {
           "src": "samples/printed/hi/12.jpg",
@@ -282,7 +306,8 @@
           "sha256": "97ebe0854c973678fb2e0bf7a2505abc6a49d0db4a470127c341d819c9859aa8",
           "width": 1696,
           "height": 2096,
-          "id": "printed-hi-12"
+          "id": "printed-hi-12",
+          "text": "printed_groundtruth/hi/12.txt"
         },
         {
           "src": "samples/printed/hi/13.jpg",
@@ -293,7 +318,8 @@
           "sha256": "c3efd02a4b915be660d41317992c19c8a933ea4b4b844f6247a48f520b0ceecd",
           "width": 1696,
           "height": 2096,
-          "id": "printed-hi-13"
+          "id": "printed-hi-13",
+          "text": "printed_groundtruth/hi/13.txt"
         },
         {
           "src": "samples/printed/hi/14.jpg",
@@ -304,53 +330,8 @@
           "sha256": "d94a9ac2f5cdc12f8f9ef635b6a0abc10f9f4c7a6ccce6243142538fac96ab5c",
           "width": 1696,
           "height": 2096,
-          "id": "printed-hi-14"
-        }
-      ],
-      "kn": [
-        {
-          "src": "samples/printed/kn/06.jpg",
-          "thumb": "samples/printed/kn/06.thumb.jpg",
-          "source_url": "printed_selected/kannada/FinancialLiteracyGuide-Kannada_36.jpg",
-          "modality": "printed",
-          "sample_id": "printed_selected_kannada_FinancialLiteracyGuide-Kannada_36",
-          "sha256": "801662eeeca3514b8d3fef78dc3e86c5ef861d1ab82c6ef5f4d1344c123596ca",
-          "width": 1655,
-          "height": 2339,
-          "id": "printed-kn-6"
-        },
-        {
-          "src": "samples/printed/kn/07.jpg",
-          "thumb": "samples/printed/kn/07.thumb.jpg",
-          "source_url": "printed_selected/kannada/MSME Report_August 2022_Kannada_5.jpg",
-          "modality": "printed",
-          "sample_id": "printed_selected_kannada_MSME Report_August 2022_Kannada_5",
-          "sha256": "62a45371f72b8d59c27efcd1a9e12958c0a3535f5940fc68ab6fe424ccf27562",
-          "width": 1696,
-          "height": 2096,
-          "id": "printed-kn-7"
-        },
-        {
-          "src": "samples/printed/kn/08.jpg",
-          "thumb": "samples/printed/kn/08.thumb.jpg",
-          "source_url": "printed_selected/kannada/MSME Report_August 2022_Kannada_9.jpg",
-          "modality": "printed",
-          "sample_id": "printed_selected_kannada_MSME Report_August 2022_Kannada_9",
-          "sha256": "d3dd185e35428a769930f2bddea4f13ab6e8fc0b3c0d42b2e0f837064206f312",
-          "width": 1696,
-          "height": 2096,
-          "id": "printed-kn-8"
-        },
-        {
-          "src": "samples/printed/kn/09.jpg",
-          "thumb": "samples/printed/kn/09.thumb.jpg",
-          "source_url": "printed_selected/kannada/MSME Report_August 2022_Kannada_14.jpg",
-          "modality": "printed",
-          "sample_id": "printed_selected_kannada_MSME Report_August 2022_Kannada_14",
-          "sha256": "061a95ba084f08ca81b8e181eebffe95af8c8aaf47f6071e8b4b355dc065be8e",
-          "width": 1696,
-          "height": 2096,
-          "id": "printed-kn-9"
+          "id": "printed-hi-14",
+          "text": "printed_groundtruth/hi/14.txt"
         }
       ],
       "ml": [
@@ -363,7 +344,8 @@
           "sha256": "1246cb08d67b8960fb3f688437e312fbd4cb2ba4594726e985f5497e013d3b3b",
           "width": 1700,
           "height": 2200,
-          "id": "printed-ml-6"
+          "id": "printed-ml-6",
+          "text": "printed_groundtruth/ml/06.txt"
         },
         {
           "src": "samples/printed/ml/07.jpg",
@@ -374,7 +356,8 @@
           "sha256": "e056cc6cb3db606a105bdac951a1b94269528b6e67c3cbae2d7fd8864b731646",
           "width": 1787,
           "height": 2584,
-          "id": "printed-ml-7"
+          "id": "printed-ml-7",
+          "text": "printed_groundtruth/ml/07.txt"
         },
         {
           "src": "samples/printed/ml/08.jpg",
@@ -385,7 +368,8 @@
           "sha256": "cdb173861cab415b1bca218f2c4f60c3b6d1b52a3279afb86c334fe3c04641ab",
           "width": 1787,
           "height": 2584,
-          "id": "printed-ml-8"
+          "id": "printed-ml-8",
+          "text": "printed_groundtruth/ml/08.txt"
         },
         {
           "src": "samples/printed/ml/09.jpg",
@@ -396,7 +380,8 @@
           "sha256": "1893795bf258a601d4ec9a9944e9565397905f2e0080576c316a463d337937be",
           "width": 1787,
           "height": 2584,
-          "id": "printed-ml-9"
+          "id": "printed-ml-9",
+          "text": "printed_groundtruth/ml/09.txt"
         },
         {
           "src": "samples/printed/ml/10.jpg",
@@ -407,7 +392,8 @@
           "sha256": "fd4070b840d51db113a2d680715aa500cc74971acfa61c1dca9c0aa1accc3293",
           "width": 1787,
           "height": 2584,
-          "id": "printed-ml-10"
+          "id": "printed-ml-10",
+          "text": "printed_groundtruth/ml/10.txt"
         },
         {
           "src": "samples/printed/ml/11.jpg",
@@ -418,7 +404,8 @@
           "sha256": "b9f014412db36e48dc71aa56897d464ec7606496682fdd347609c698666f45fe",
           "width": 1787,
           "height": 2584,
-          "id": "printed-ml-11"
+          "id": "printed-ml-11",
+          "text": "printed_groundtruth/ml/11.txt"
         },
         {
           "src": "samples/printed/ml/12.jpg",
@@ -429,7 +416,8 @@
           "sha256": "29bac884515edf9ab65eeb8ab148165e1a92566ae9596e477f82aa8c36fdefd2",
           "width": 1696,
           "height": 2096,
-          "id": "printed-ml-12"
+          "id": "printed-ml-12",
+          "text": "printed_groundtruth/ml/12.txt"
         },
         {
           "src": "samples/printed/ml/13.jpg",
@@ -440,7 +428,8 @@
           "sha256": "2acbead86dcd5cb558b21789207d2eb873e4af08aae9432e86e7a18f7c1558c3",
           "width": 1696,
           "height": 2096,
-          "id": "printed-ml-13"
+          "id": "printed-ml-13",
+          "text": "printed_groundtruth/ml/13.txt"
         },
         {
           "src": "samples/printed/ml/14.jpg",
@@ -451,7 +440,8 @@
           "sha256": "50ab7dd9f712e557252fe95973679c27594c5e8520ad6286a05263b5a58c5a9c",
           "width": 1696,
           "height": 2096,
-          "id": "printed-ml-14"
+          "id": "printed-ml-14",
+          "text": "printed_groundtruth/ml/14.txt"
         }
       ],
       "mr": [
@@ -464,7 +454,8 @@
           "sha256": "03e05a468670eb205d4009220ab0cbc45fbb96a83b8e9b2560e99839df8d172d",
           "width": 1700,
           "height": 2200,
-          "id": "printed-mr-6"
+          "id": "printed-mr-6",
+          "text": "printed_groundtruth/mr/06.txt"
         },
         {
           "src": "samples/printed/mr/07.jpg",
@@ -475,7 +466,8 @@
           "sha256": "9b82c4bc723fa1152f7fd85357d12bc61fe57df0bae626ac8e9df07e05d0e1de",
           "width": 1806,
           "height": 2573,
-          "id": "printed-mr-7"
+          "id": "printed-mr-7",
+          "text": "printed_groundtruth/mr/07.txt"
         },
         {
           "src": "samples/printed/mr/08.jpg",
@@ -486,7 +478,8 @@
           "sha256": "0109224716ff191d55a51d33a457fe816299f369a8d4823b34901199040b25cf",
           "width": 1806,
           "height": 2573,
-          "id": "printed-mr-8"
+          "id": "printed-mr-8",
+          "text": "printed_groundtruth/mr/08.txt"
         },
         {
           "src": "samples/printed/mr/09.jpg",
@@ -497,7 +490,8 @@
           "sha256": "cb3b7df8c5abb7e973a3d341d9a6bf3b5eb9b3c73726eab883cf653d86937c3b",
           "width": 1806,
           "height": 2573,
-          "id": "printed-mr-9"
+          "id": "printed-mr-9",
+          "text": "printed_groundtruth/mr/09.txt"
         },
         {
           "src": "samples/printed/mr/10.jpg",
@@ -508,7 +502,8 @@
           "sha256": "4e85cd7e4cefd304259951640e68009a07b6cf3af80fcddeb7e7f1798375a692",
           "width": 1806,
           "height": 2573,
-          "id": "printed-mr-10"
+          "id": "printed-mr-10",
+          "text": "printed_groundtruth/mr/10.txt"
         },
         {
           "src": "samples/printed/mr/11.jpg",
@@ -519,7 +514,8 @@
           "sha256": "9a5907f352e92d2ed1ccc09bdd11108100079b0a12138861b16e5a4556c30784",
           "width": 1806,
           "height": 2573,
-          "id": "printed-mr-11"
+          "id": "printed-mr-11",
+          "text": "printed_groundtruth/mr/11.txt"
         },
         {
           "src": "samples/printed/mr/12.jpg",
@@ -530,7 +526,8 @@
           "sha256": "e4f06d6c985a3125f3a0410c54339df22f7861899fcf8e14e4eebecf947cbc14",
           "width": 1696,
           "height": 2096,
-          "id": "printed-mr-12"
+          "id": "printed-mr-12",
+          "text": "printed_groundtruth/mr/12.txt"
         },
         {
           "src": "samples/printed/mr/13.jpg",
@@ -541,7 +538,8 @@
           "sha256": "abd8eb5fcc222d3523e9751c783611299eaaa5b220b5c1d93ccf7fc283639354",
           "width": 1696,
           "height": 2096,
-          "id": "printed-mr-13"
+          "id": "printed-mr-13",
+          "text": "printed_groundtruth/mr/13.txt"
         },
         {
           "src": "samples/printed/mr/14.jpg",
@@ -552,7 +550,8 @@
           "sha256": "8672d3ac8fb4c7f6aa1f32367f781b05f8412244e0c4f236cac9b80635b8dfb1",
           "width": 1696,
           "height": 2096,
-          "id": "printed-mr-14"
+          "id": "printed-mr-14",
+          "text": "printed_groundtruth/mr/14.txt"
         }
       ],
       "ta": [
@@ -565,7 +564,8 @@
           "sha256": "1f3ee31ef35af404861d7cb9ae76c41c5ec316cf69f15d00d87a77d49aba87d2",
           "width": 1700,
           "height": 2200,
-          "id": "printed-ta-6"
+          "id": "printed-ta-6",
+          "text": "printed_groundtruth/ta/06.txt"
         },
         {
           "src": "samples/printed/ta/07.jpg",
@@ -576,7 +576,8 @@
           "sha256": "e6fb5456b99038a5915d9b024d4657884d75b4b91147391236682a942bf4fe90",
           "width": 1700,
           "height": 2441,
-          "id": "printed-ta-7"
+          "id": "printed-ta-7",
+          "text": "printed_groundtruth/ta/07.txt"
         },
         {
           "src": "samples/printed/ta/08.jpg",
@@ -587,7 +588,8 @@
           "sha256": "cbe52de0252609d9a7de87e997d6800e40f1973f30cadfe63cea20cd2169b22c",
           "width": 1700,
           "height": 2441,
-          "id": "printed-ta-8"
+          "id": "printed-ta-8",
+          "text": "printed_groundtruth/ta/08.txt"
         },
         {
           "src": "samples/printed/ta/09.jpg",
@@ -598,7 +600,8 @@
           "sha256": "6c51d527f961d195f07eab7c645ba2e69c2982cd58751903af46adbe973a23a6",
           "width": 1700,
           "height": 2441,
-          "id": "printed-ta-9"
+          "id": "printed-ta-9",
+          "text": "printed_groundtruth/ta/09.txt"
         },
         {
           "src": "samples/printed/ta/10.jpg",
@@ -609,7 +612,8 @@
           "sha256": "53506e0d71c70bef9ae4f8a1ff06853eeceb4585bc4cd9f518fc058851ce21c2",
           "width": 1700,
           "height": 2441,
-          "id": "printed-ta-10"
+          "id": "printed-ta-10",
+          "text": "printed_groundtruth/ta/10.txt"
         },
         {
           "src": "samples/printed/ta/11.jpg",
@@ -620,7 +624,8 @@
           "sha256": "a436cc864116f1b883bb9f0798212697fbbe4b60cb69f2f47d6696ce5006ed79",
           "width": 1700,
           "height": 2441,
-          "id": "printed-ta-11"
+          "id": "printed-ta-11",
+          "text": "printed_groundtruth/ta/11.txt"
         },
         {
           "src": "samples/printed/ta/12.jpg",
@@ -631,7 +636,8 @@
           "sha256": "743217a8a6ea45d223e04849144dc7e464b2c787c97a57e058b7649428269aba",
           "width": 1696,
           "height": 2096,
-          "id": "printed-ta-12"
+          "id": "printed-ta-12",
+          "text": "printed_groundtruth/ta/12.txt"
         },
         {
           "src": "samples/printed/ta/13.jpg",
@@ -642,7 +648,8 @@
           "sha256": "79841e9c2c8c0b79b034d2a32b49b4133a9e7c9a243623cca70c19e4a6b34f71",
           "width": 1696,
           "height": 2096,
-          "id": "printed-ta-13"
+          "id": "printed-ta-13",
+          "text": "printed_groundtruth/ta/13.txt"
         },
         {
           "src": "samples/printed/ta/14.jpg",
@@ -653,7 +660,8 @@
           "sha256": "1cc79fbc79a551bc729a482338e7ce82becd0647137ef9d7ec86ef06f9f9e910",
           "width": 1696,
           "height": 2096,
-          "id": "printed-ta-14"
+          "id": "printed-ta-14",
+          "text": "printed_groundtruth/ta/14.txt"
         }
       ],
       "te": [
@@ -666,7 +674,8 @@
           "sha256": "31f6fe63db20e432a299ee02af42588dc88904cdbc7dd67cddf2cc6d8c63c8e3",
           "width": 1700,
           "height": 2200,
-          "id": "printed-te-6"
+          "id": "printed-te-6",
+          "text": "printed_groundtruth/te/06.txt"
         },
         {
           "src": "samples/printed/te/07.jpg",
@@ -677,7 +686,8 @@
           "sha256": "726176bc8bd14762073de0d111d5634f049188e9c69e7b51f6b55383f9b74803",
           "width": 1775,
           "height": 2264,
-          "id": "printed-te-7"
+          "id": "printed-te-7",
+          "text": "printed_groundtruth/te/07.txt"
         },
         {
           "src": "samples/printed/te/08.jpg",
@@ -688,7 +698,8 @@
           "sha256": "0db80d60ceb9b32f3968e625064b2ca51ad161f02ea8f6d1d5b4850882e1382b",
           "width": 1775,
           "height": 2264,
-          "id": "printed-te-8"
+          "id": "printed-te-8",
+          "text": "printed_groundtruth/te/08.txt"
         },
         {
           "src": "samples/printed/te/09.jpg",
@@ -699,7 +710,8 @@
           "sha256": "e4736301dda78b78a41774e1ec0732bafa926d8097ae9ce92b0b87e421a709a3",
           "width": 1775,
           "height": 2264,
-          "id": "printed-te-9"
+          "id": "printed-te-9",
+          "text": "printed_groundtruth/te/09.txt"
         },
         {
           "src": "samples/printed/te/10.jpg",
@@ -710,7 +722,8 @@
           "sha256": "ec9ff0d76d208e7b08786afeae12f8247e3f62e9d004973530b779d9c25fc22e",
           "width": 1775,
           "height": 2264,
-          "id": "printed-te-10"
+          "id": "printed-te-10",
+          "text": "printed_groundtruth/te/10.txt"
         },
         {
           "src": "samples/printed/te/11.jpg",
@@ -721,7 +734,8 @@
           "sha256": "51fc212022b967e58832d44d40da19a6ca113ea464aa62c34f079f058f64b47e",
           "width": 1775,
           "height": 2264,
-          "id": "printed-te-11"
+          "id": "printed-te-11",
+          "text": "printed_groundtruth/te/11.txt"
         },
         {
           "src": "samples/printed/te/12.jpg",
@@ -732,7 +746,8 @@
           "sha256": "321224883f73a5823605672b7bcc239db7ae8578d95e6497d67481ddc79d031c",
           "width": 1696,
           "height": 2096,
-          "id": "printed-te-12"
+          "id": "printed-te-12",
+          "text": "printed_groundtruth/te/12.txt"
         },
         {
           "src": "samples/printed/te/13.jpg",
@@ -743,7 +758,8 @@
           "sha256": "fd8d85bdd8146a66ba03a460bd201da35057f570b7935bf0a2fb9a906a8e11c7",
           "width": 1696,
           "height": 2096,
-          "id": "printed-te-13"
+          "id": "printed-te-13",
+          "text": "printed_groundtruth/te/13.txt"
         },
         {
           "src": "samples/printed/te/14.jpg",
@@ -754,7 +770,8 @@
           "sha256": "96107166b9e7a7232fbd7cce8312a71545eca8c034d8b8688bc59317045625f3",
           "width": 1696,
           "height": 2096,
-          "id": "printed-te-14"
+          "id": "printed-te-14",
+          "text": "printed_groundtruth/te/14.txt"
         }
       ]
     },
@@ -769,7 +786,8 @@
           "sha256": "062ec59dc03dd7c87aff676466319accdec01366c53ad1425927591d1029a102",
           "width": 2448,
           "height": 3264,
-          "id": "handwritten-bn-1"
+          "id": "handwritten-bn-1",
+          "text": "ocr_output/handwritten/bn/01.txt"
         },
         {
           "src": "samples/handwritten/bn/02.jpg",
@@ -780,7 +798,8 @@
           "sha256": "213c41a45456beaf6aa73f423fca9388894c64e67ab91aff54b56f892a2cf44a",
           "width": 3120,
           "height": 4160,
-          "id": "handwritten-bn-2"
+          "id": "handwritten-bn-2",
+          "text": "ocr_output/handwritten/bn/02.txt"
         },
         {
           "src": "samples/handwritten/bn/03.jpg",
@@ -791,7 +810,8 @@
           "sha256": "075ada4b59697ce5e0bab6eea3d9cc2c199778ceab0c86b9bccfe16669664fa6",
           "width": 3120,
           "height": 4160,
-          "id": "handwritten-bn-3"
+          "id": "handwritten-bn-3",
+          "text": "ocr_output/handwritten/bn/03.txt"
         },
         {
           "src": "samples/handwritten/bn/04.jpg",
@@ -802,7 +822,8 @@
           "sha256": "f699c160aea92101c94230f983619ebdf09e6c3bd16b70b114ca275408f3937f",
           "width": 3120,
           "height": 4160,
-          "id": "handwritten-bn-4"
+          "id": "handwritten-bn-4",
+          "text": "ocr_output/handwritten/bn/04.txt"
         },
         {
           "src": "samples/handwritten/bn/05.jpg",
@@ -813,7 +834,8 @@
           "sha256": "00c3e3e5c8c078b85840906a3027b4cae2aa2438073f30c1a53e6f5335fa556b",
           "width": 3072,
           "height": 4080,
-          "id": "handwritten-bn-5"
+          "id": "handwritten-bn-5",
+          "text": "ocr_output/handwritten/bn/05.txt"
         },
         {
           "src": "samples/handwritten/bn/06.jpg",
@@ -824,7 +846,8 @@
           "sha256": "0d8697bf9fedb1ad5880feef5605d07878d961ff13c2499825ecd0ae8a39cddb",
           "width": 663,
           "height": 424,
-          "id": "handwritten-bn-6"
+          "id": "handwritten-bn-6",
+          "text": "ocr_output/handwritten/bn/06.txt"
         },
         {
           "src": "samples/handwritten/bn/07.jpg",
@@ -835,7 +858,8 @@
           "sha256": "0480676d5f9738cb145dced8abb5ebe1ee19722f4554f85852fee7cd0268bf1d",
           "width": 1653,
           "height": 2339,
-          "id": "handwritten-bn-7"
+          "id": "handwritten-bn-7",
+          "text": "ocr_output/handwritten/bn/07.txt"
         }
       ],
       "gu": [
@@ -848,7 +872,8 @@
           "sha256": "f467152c9b86513cf58519927cbf9d68de39d31e7f5412b28df432c419b39246",
           "width": 4032,
           "height": 3024,
-          "id": "handwritten-gu-1"
+          "id": "handwritten-gu-1",
+          "text": "ocr_output/handwritten/gu/01.txt"
         },
         {
           "src": "samples/handwritten/gu/02.jpg",
@@ -859,7 +884,8 @@
           "sha256": "37e3019fc7f3940cd0c56f28abfaa5d96253ec9a172a38b3a918672da8bc7233",
           "width": 3120,
           "height": 4208,
-          "id": "handwritten-gu-2"
+          "id": "handwritten-gu-2",
+          "text": "ocr_output/handwritten/gu/02.txt"
         },
         {
           "src": "samples/handwritten/gu/03.jpg",
@@ -870,7 +896,8 @@
           "sha256": "a9c1a07375f92ccdcf48f0d2c4828234f37fd5081fe963f97617509203db12af",
           "width": 1840,
           "height": 612,
-          "id": "handwritten-gu-3"
+          "id": "handwritten-gu-3",
+          "text": "ocr_output/handwritten/gu/03.txt"
         },
         {
           "src": "samples/handwritten/gu/04.jpg",
@@ -881,7 +908,8 @@
           "sha256": "410cdedeec24f48e93d2c53b3c079b909428ec52fc3b3f68deefd1413494e456",
           "width": 3786,
           "height": 1453,
-          "id": "handwritten-gu-4"
+          "id": "handwritten-gu-4",
+          "text": "ocr_output/handwritten/gu/04.txt"
         },
         {
           "src": "samples/handwritten/gu/05.jpg",
@@ -892,7 +920,8 @@
           "sha256": "589525588364bd69433e23499d14e0bbe839710b185990400be810e025b5fde6",
           "width": 4000,
           "height": 3000,
-          "id": "handwritten-gu-5"
+          "id": "handwritten-gu-5",
+          "text": "ocr_output/handwritten/gu/05.txt"
         },
         {
           "src": "samples/handwritten/gu/06.jpg",
@@ -903,7 +932,8 @@
           "sha256": "5f3ac8d8b9021c890644c964ea1eb351629350ce8654c056b1a95257fe70f6b1",
           "width": 2480,
           "height": 3507,
-          "id": "handwritten-gu-6"
+          "id": "handwritten-gu-6",
+          "text": "ocr_output/handwritten/gu/06.txt"
         },
         {
           "src": "samples/handwritten/gu/07.jpg",
@@ -914,7 +944,8 @@
           "sha256": "c597c74a301754ae07f515842f316cac9f4d0ec2c01d4758e7227ba7649f2a73",
           "width": 2480,
           "height": 3507,
-          "id": "handwritten-gu-7"
+          "id": "handwritten-gu-7",
+          "text": "ocr_output/handwritten/gu/07.txt"
         }
       ],
       "hi": [
@@ -927,7 +958,8 @@
           "sha256": "6075ce8694438cb5391b2a1dbb365a00ef0b70a25c923e10199bc1cd785d346a",
           "width": 2448,
           "height": 3264,
-          "id": "handwritten-hi-1"
+          "id": "handwritten-hi-1",
+          "text": "ocr_output/handwritten/hi/01.txt"
         },
         {
           "src": "samples/handwritten/hi/03.jpg",
@@ -938,7 +970,8 @@
           "sha256": "a968ad61a711a33150d5d708314748cc4014761c828f1a06b53d805a709e47be",
           "width": 3000,
           "height": 4000,
-          "id": "handwritten-hi-3"
+          "id": "handwritten-hi-3",
+          "text": "ocr_output/handwritten/hi/03.txt"
         },
         {
           "src": "samples/handwritten/hi/04.jpg",
@@ -949,7 +982,8 @@
           "sha256": "5d8f8dc4559733d0d64d764ae39fce29f384a2b97f491faae29292b2b4285453",
           "width": 3072,
           "height": 4080,
-          "id": "handwritten-hi-4"
+          "id": "handwritten-hi-4",
+          "text": "ocr_output/handwritten/hi/04.txt"
         },
         {
           "src": "samples/handwritten/hi/05.jpg",
@@ -960,7 +994,8 @@
           "sha256": "5ebc7d994d688f04944a54f5e00f1a626425e8f6dda95a39b941adb1bebfb5a3",
           "width": 3000,
           "height": 4000,
-          "id": "handwritten-hi-5"
+          "id": "handwritten-hi-5",
+          "text": "ocr_output/handwritten/hi/05.txt"
         },
         {
           "src": "samples/handwritten/hi/06.jpg",
@@ -971,7 +1006,8 @@
           "sha256": "e25c57f93616bac0abfb2be0ea568c57bd22ae2d72cf5f2e43b90d4853add158",
           "width": 2860,
           "height": 4050,
-          "id": "handwritten-hi-6"
+          "id": "handwritten-hi-6",
+          "text": "ocr_output/handwritten/hi/06.txt"
         },
         {
           "src": "samples/handwritten/hi/07.jpg",
@@ -982,7 +1018,8 @@
           "sha256": "c5d2dc214bda0e1876d1ed0914a401371b5a4838c7b1ceffbe513fc03ff49cd6",
           "width": 2480,
           "height": 3507,
-          "id": "handwritten-hi-7"
+          "id": "handwritten-hi-7",
+          "text": "ocr_output/handwritten/hi/07.txt"
         }
       ],
       "kn": [
@@ -995,7 +1032,8 @@
           "sha256": "aaf12ba66f37a03845359dbabb2527b32ae63aec74189717b49fdf62ca2c6360",
           "width": 1257,
           "height": 2150,
-          "id": "handwritten-kn-1"
+          "id": "handwritten-kn-1",
+          "text": "ocr_output/handwritten/kn/01.txt"
         },
         {
           "src": "samples/handwritten/kn/02.jpg",
@@ -1006,7 +1044,8 @@
           "sha256": "8ddf51b61f6b8b79e37db5a9ab4a3b0760f63f922b7e6a684e90f09ab289b09c",
           "width": 1837,
           "height": 2560,
-          "id": "handwritten-kn-2"
+          "id": "handwritten-kn-2",
+          "text": "ocr_output/handwritten/kn/02.txt"
         }
       ],
       "ml": [
@@ -1019,7 +1058,8 @@
           "sha256": "1e09ee404edb0dcdd4b6a9fba42cf7cb5787316f4f208e766224f910f0ed09b0",
           "width": 1443,
           "height": 2200,
-          "id": "handwritten-ml-1"
+          "id": "handwritten-ml-1",
+          "text": "ocr_output/handwritten/ml/01.txt"
         },
         {
           "src": "samples/handwritten/ml/02.jpg",
@@ -1030,7 +1070,8 @@
           "sha256": "2c5e180ac664831873d74221b31aa79c8eee554a0e2bfa8a321f47a11af97445",
           "width": 2448,
           "height": 3264,
-          "id": "handwritten-ml-2"
+          "id": "handwritten-ml-2",
+          "text": "ocr_output/handwritten/ml/02.txt"
         },
         {
           "src": "samples/handwritten/ml/03.jpg",
@@ -1041,7 +1082,8 @@
           "sha256": "7f24c2616ed1cc5d07bc6a7f5d7df04543c1b9e1f6cf75d1b257304d032adef6",
           "width": 847,
           "height": 1100,
-          "id": "handwritten-ml-3"
+          "id": "handwritten-ml-3",
+          "text": "ocr_output/handwritten/ml/03.txt"
         },
         {
           "src": "samples/handwritten/ml/04.jpg",
@@ -1052,7 +1094,8 @@
           "sha256": "d4d67139df2e6973b704bcec8f5371b843950c6dd8df3165c7c0c9495bb806a3",
           "width": 1700,
           "height": 1779,
-          "id": "handwritten-ml-4"
+          "id": "handwritten-ml-4",
+          "text": "ocr_output/handwritten/ml/04.txt"
         },
         {
           "src": "samples/handwritten/ml/05.jpg",
@@ -1063,7 +1106,8 @@
           "sha256": "ea65521b84bbaf56f2e02bdcb53c9013a0774f86c5d632a83f27f1f8aba2b7ff",
           "width": 1502,
           "height": 2200,
-          "id": "handwritten-ml-5"
+          "id": "handwritten-ml-5",
+          "text": "ocr_output/handwritten/ml/05.txt"
         },
         {
           "src": "samples/handwritten/ml/06.jpg",
@@ -1074,7 +1118,8 @@
           "sha256": "51afea5c04972199593c51a23d51ae86b66ac67f1e12176dbf7dded3b2c6159f",
           "width": 1403,
           "height": 2234,
-          "id": "handwritten-ml-6"
+          "id": "handwritten-ml-6",
+          "text": "ocr_output/handwritten/ml/06.txt"
         },
         {
           "src": "samples/handwritten/ml/07.jpg",
@@ -1085,7 +1130,8 @@
           "sha256": "e516977d918614d6f188fb8736085c32c8e9a852590ef2ef35a64a9c9f70be75",
           "width": 1600,
           "height": 1080,
-          "id": "handwritten-ml-7"
+          "id": "handwritten-ml-7",
+          "text": "ocr_output/handwritten/ml/07.txt"
         }
       ],
       "mr": [
@@ -1098,7 +1144,8 @@
           "sha256": "d940503a1934a5af95f6dce1c84ecad622474c2a2cb7bb39aaf6fbfab4a804e1",
           "width": 3120,
           "height": 4160,
-          "id": "handwritten-mr-1"
+          "id": "handwritten-mr-1",
+          "text": "ocr_output/handwritten/mr/01.txt"
         },
         {
           "src": "samples/handwritten/mr/02.jpg",
@@ -1109,7 +1156,8 @@
           "sha256": "c3068374ddfbc8e1cfedf4bc6d5f3d00afd4b24da0ad5220c946c2dda88f6bca",
           "width": 3072,
           "height": 4080,
-          "id": "handwritten-mr-2"
+          "id": "handwritten-mr-2",
+          "text": "ocr_output/handwritten/mr/02.txt"
         },
         {
           "src": "samples/handwritten/mr/03.jpg",
@@ -1120,7 +1168,8 @@
           "sha256": "eb651e9ee0979a29ee3ea8403ace51fae1eb5e3a6631214d26f0d45edf23cdf2",
           "width": 4144,
           "height": 1968,
-          "id": "handwritten-mr-3"
+          "id": "handwritten-mr-3",
+          "text": "ocr_output/handwritten/mr/03.txt"
         },
         {
           "src": "samples/handwritten/mr/05.jpg",
@@ -1131,7 +1180,8 @@
           "sha256": "17199eba8edb0b8eb1eb60275a8ad62b0e2ff06342e92019439139f00d93f922",
           "width": 3120,
           "height": 4160,
-          "id": "handwritten-mr-5"
+          "id": "handwritten-mr-5",
+          "text": "ocr_output/handwritten/mr/05.txt"
         }
       ],
       "ta": [
@@ -1144,7 +1194,8 @@
           "sha256": "5ae5eaef811eff7e14bfca15f0b46f09e159af558842b56a14e980393870185c",
           "width": 3120,
           "height": 4160,
-          "id": "handwritten-ta-1"
+          "id": "handwritten-ta-1",
+          "text": "ocr_output/handwritten/ta/01.txt"
         },
         {
           "src": "samples/handwritten/ta/02.jpg",
@@ -1155,7 +1206,8 @@
           "sha256": "ec364f1bb22794bb291db678b326deabd2fefef1fb7cf8e236fa49726715fe79",
           "width": 3456,
           "height": 3456,
-          "id": "handwritten-ta-2"
+          "id": "handwritten-ta-2",
+          "text": "ocr_output/handwritten/ta/02.txt"
         },
         {
           "src": "samples/handwritten/ta/03.jpg",
@@ -1166,7 +1218,8 @@
           "sha256": "ec728a03d52558b97214bd95af39add55a2dd9a99b1d2a5cbd25937003da8240",
           "width": 3456,
           "height": 4608,
-          "id": "handwritten-ta-3"
+          "id": "handwritten-ta-3",
+          "text": "ocr_output/handwritten/ta/03.txt"
         },
         {
           "src": "samples/handwritten/ta/04.jpg",
@@ -1177,7 +1230,8 @@
           "sha256": "ad8fcfeca7a0f22084485fcf1b971893b2dada1ab975529d0f9933d7728a956c",
           "width": 2992,
           "height": 4000,
-          "id": "handwritten-ta-4"
+          "id": "handwritten-ta-4",
+          "text": "ocr_output/handwritten/ta/04.txt"
         },
         {
           "src": "samples/handwritten/ta/05.jpg",
@@ -1188,7 +1242,8 @@
           "sha256": "160f03556c36516ab53e1188e90936fdbc9539e2af47bb1abaa6d5221e0e126e",
           "width": 720,
           "height": 1280,
-          "id": "handwritten-ta-5"
+          "id": "handwritten-ta-5",
+          "text": "ocr_output/handwritten/ta/05.txt"
         }
       ],
       "te": [
@@ -1201,7 +1256,8 @@
           "sha256": "47a18ce86dc2a13605de43816c029be01b804806dcf9f0fad7a93f79a5dd7e76",
           "width": 3000,
           "height": 3000,
-          "id": "handwritten-te-1"
+          "id": "handwritten-te-1",
+          "text": "ocr_output/handwritten/te/01.txt"
         },
         {
           "src": "samples/handwritten/te/02.jpg",
@@ -1212,7 +1268,8 @@
           "sha256": "af903adfd5476829c5d985e20e7c6d16c8ea64e682870da1723c2f02b8e29034",
           "width": 1821,
           "height": 2511,
-          "id": "handwritten-te-2"
+          "id": "handwritten-te-2",
+          "text": "ocr_output/handwritten/te/02.txt"
         },
         {
           "src": "samples/handwritten/te/03.jpg",
@@ -1223,7 +1280,8 @@
           "sha256": "3757bca09a355f74bb873f794c8c41613bd86075e62e7e366aecd863689fddf2",
           "width": 1486,
           "height": 1108,
-          "id": "handwritten-te-3"
+          "id": "handwritten-te-3",
+          "text": "ocr_output/handwritten/te/03.txt"
         },
         {
           "src": "samples/handwritten/te/04.jpg",
@@ -1234,7 +1292,8 @@
           "sha256": "aef2bd5a41b9c344a643f78a17291c48ce74b21e8f28fdaec59431a01c75e781",
           "width": 3356,
           "height": 3104,
-          "id": "handwritten-te-4"
+          "id": "handwritten-te-4",
+          "text": "ocr_output/handwritten/te/04.txt"
         },
         {
           "src": "samples/handwritten/te/05.jpg",
@@ -1245,7 +1304,8 @@
           "sha256": "2f6180501bd072d732853199402e7e7cb2f3fb759accc306ff7debb8ece640e0",
           "width": 3120,
           "height": 4160,
-          "id": "handwritten-te-5"
+          "id": "handwritten-te-5",
+          "text": "ocr_output/handwritten/te/05.txt"
         },
         {
           "src": "samples/handwritten/te/06.jpg",
@@ -1256,7 +1316,8 @@
           "sha256": "50d8e285e4aada6e51195687b7bf47943dd84663995b7ba3425e015f17c7f0a1",
           "width": 2119,
           "height": 2754,
-          "id": "handwritten-te-6"
+          "id": "handwritten-te-6",
+          "text": "ocr_output/handwritten/te/06.txt"
         },
         {
           "src": "samples/handwritten/te/07.jpg",
@@ -1267,7 +1328,8 @@
           "sha256": "1112f330ad14440b9720701539a83159ece479e79d73506e46ee4429be5f7487",
           "width": 2125,
           "height": 2852,
-          "id": "handwritten-te-7"
+          "id": "handwritten-te-7",
+          "text": "ocr_output/handwritten/te/07.txt"
         }
       ]
     },

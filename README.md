@@ -103,6 +103,24 @@ Commit `samples/` and the page shows the samples. Until then, each domain
 says that no samples have been added. Set `samplesUrl: ""` in `CONFIG` to hide
 the section.
 
+### Stored output for printed and handwritten samples
+
+Printed and handwritten samples are not sent to the OCR server. Clicking one
+opens and reads it: after a random 10–20 s (`storedDelayMs` in `CONFIG`) the page
+shows the sample's stored model output. Tables, and pages people upload
+themselves, still go to the server.
+
+- Printed: `printed_groundtruth/<lang>/<NN>.txt` (shashiocr output, made with
+  `python3 tools/make_printed_groundtruth.py`; see `printed_groundtruth/index.json`).
+- Handwritten: `ocr_output/handwritten/<lang>/<NN>.txt`.
+
+`<NN>` is the sample's image name (`samples/printed/hi/06.jpg` → `printed_groundtruth/hi/06.txt`).
+After adding or changing these files, or after rebuilding the manifest, run
+`python3 tools/link_stored_text.py`. It sets each sample's `"text"` field in
+`samples/manifest.json`; a sample without one is read by the server as before.
+The stored text is only used while the language and writing type still match
+the sample. Set `useStoredText: false` in `CONFIG` to send every sample to the server.
+
 ## Tests
 
 ```

@@ -549,6 +549,11 @@ const CONFIG = {
   handwrittenVersion: "V-01.11.00.00",
   // Reference samples (built by tools/build_samples.py). Set to "" to hide the section.
   samplesUrl: "samples/manifest.json",
+  // A sample whose manifest entry has "text" (stored model output, added by
+  // tools/link_stored_text.py) is read from that file after a random wait in this
+  // range instead of calling the server. Set useStoredText to false to always use the server.
+  useStoredText: true,
+  storedDelayMs: [10000, 20000],
   apiKey: "",
   pdfScale: 2,          // PDF render scale (2 = about 150 dpi for A4)
   maxPdfPages: 200,
@@ -911,7 +916,26 @@ async function pickSample(k) {
   const d = samples.domain, l = sampleLang(d), s = samples.data[d][l][k];
   samples.pick[`${d}/${l}`] = k;
   sampleContext(d, l, s);
-  await openSample(d, l, k);
+  const i = await openSample(d, l, k);
+  // Printed and handwritten samples are read straight away (from their stored output).
+  if (i >= 0 && state.pages[i].stored && !state.pages[i].kind) await convertIndices([i], "text");
+}
+
+// Stored output for page p, if it is a sample and is still read with the sample's language and
+// writing type. Waits a random 10-20 s first. Returns null when there is no stored file.
+async function storedText(p, signal) {
+  const st = p.stored;
+  if (!st || st.lang !== state.lang || st.modality !== state.modality) return null;
+  let text;
+  try {
+    const r = await fetch(st.url, { cache: "no-cache" });
+    if (!r.ok) return null;
+    text = await r.text();
+  } catch { return null; }
+  if (!text.trim()) return null;
+  const [a, b] = CONFIG.storedDelayMs || [0, 0];
+  await sleep(a + Math.random() * Math.max(0, b - a), signal);
+  return [{ text: text.trim(), meta: { source: "stored", file: st.url } }];
 }
 
 // Open a sample as a page (once). Returns its page index, or -1.
@@ -939,6 +963,8 @@ function openSample(d, l, k) {
       const im = await loadImage(src);
       const p = makePage(name, src, im.naturalWidth, im.naturalHeight);
       p.sampleId = s.id;
+      if (CONFIG.useStoredText && d !== "table" && typeof s.text === "string" && s.text)
+        p.stored = { url: s.text, lang: l, modality: sampleModality(d, s) };
       if (d === "table" && typeof s.cropped === "boolean") p.tableMode = s.cropped ? "table" : "auto";
       state.pages.push(p);
       showPage(state.pages.length - 1);
@@ -1461,7 +1487,7 @@ async function convertIndices(indices, kind = "text") {
         const j = await ocrTable(data, state.abort.signal, p.tableMode);
         p.kind = "table"; p.html = DOMPurify.sanitize(j.html); p.text = null; p.raw = j;
       } else {
-        const j = await ocrTextWhole(data, state.abort.signal, () =>
+        const j = await storedText(p, state.abort.signal) || await ocrTextWhole(data, state.abort.signal, () =>
           setRun(`<b>${esc(p.name)}</b> is large for the server; reading it in parts (${langName}, ${state.modality})…`,
             done, indices.length, true));
         p.kind = "text"; p.text = tidy(extractText(j)); p.html = null; p.raw = j;

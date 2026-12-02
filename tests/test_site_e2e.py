@@ -75,6 +75,17 @@ def wait_idle(page):
     page.wait_for_function("() => !state.busy", timeout=310_000 if LIVE else 20_000)
 
 
+def without_stored_text(page):
+    """Serve the repo manifest without the samples' "text" links, so samples go to the OCR server."""
+    m = json.loads((ROOT / "samples" / "manifest.json").read_text(encoding="utf-8"))
+    for langs in m["domains"].values():
+        for entries in langs.values():
+            for e in entries:
+                e.pop("text", None)
+    page.route("**/samples/manifest.json",
+               lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(m)))
+
+
 def manifest_of(page):
     return page.evaluate("() => samples.data")
 
@@ -278,6 +289,7 @@ def test_large_page_is_read_in_bands_after_gateway_timeout(browser, repo_site):
     page.route("**/health", lambda r: r.fulfill(status=200, content_type="application/json", body='{"ok":true}'))
     page.route("**/ocr/infer", text)
     page.route(re.compile(r"https://fonts\.(googleapis|gstatic)\.com/.*"), lambda r: r.fulfill(status=200, content_type="text/css", body=""))
+    without_stored_text(page)
     page.goto(repo_site + "/index.html")
     page.wait_for_function("() => samples.data !== null")
     if not manifest_of(page)["printed"]:
@@ -297,9 +309,51 @@ def test_large_page_is_read_in_bands_after_gateway_timeout(browser, repo_site):
     ctx.close()
 
 
+def test_sample_with_stored_text_is_read_from_its_file(browser, repo_site):
+    """Clicking a printed or handwritten sample that has stored output shows that text after
+    10-20 s, without calling the OCR server. An uploaded page still goes to the server."""
+    import time
+    calls = []
+    ctx = browser.new_context(viewport={"width": 1440, "height": 900})
+    page = ctx.new_page()
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.route("**/health", lambda r: r.fulfill(status=200, content_type="application/json", body='{"ok":true}'))
+    page.route("**/ocr/infer", lambda r: (calls.append(1), r.fulfill(status=200, content_type="application/json",
+                                                                       body='[{"text": "FROM SERVER"}]')))
+    page.route(re.compile(r"https://fonts\.(googleapis|gstatic)\.com/.*"), lambda r: r.fulfill(status=200, content_type="text/css", body=""))
+    page.goto(repo_site + "/index.html")
+    page.wait_for_function("() => samples.data !== null")
+    data = manifest_of(page)
+    for n, d in enumerate(("printed", "handwritten")):
+        lang = next((l for l, v in data[d].items() if v[0].get("text")), None)
+        if not lang:
+            continue
+        page.click(f'#domainSeg button[data-domain="{d}"]')
+        page.click(f'#sampleLangs .script[data-lang="{lang}"]')
+        t0 = time.time()
+        page.click('#sampleGrid .thumb[data-k="0"]')          # opening the sample also reads it
+        page.wait_for_function("n => state.pages.length === n + 1 && state.pages[state.cur].status === 'done'",
+                               arg=n, timeout=30_000)
+        dt = time.time() - t0
+        want = (ROOT / data[d][lang][0]["text"]).read_text(encoding="utf-8").strip()
+        assert page.evaluate("state.pages[state.cur].text") == want
+        assert 9.5 <= dt <= 25, dt
+        expect(page.locator("#out")).to_contain_text(want.splitlines()[0])
+    assert calls == [], "stored samples must not call the OCR server"
+    # once the language no longer matches the sample, the server is used
+    page.evaluate("() => { state.pages[state.cur].stored.lang = 'xx'; }")
+    page.click("#convertPage")
+    wait_idle(page)
+    assert calls == [1] and page.evaluate("state.pages[state.cur].text") == "FROM SERVER"
+    assert not errors, errors
+    ctx.close()
+
+
 @pytest.mark.skipif(not LIVE, reason="set OCR_LIVE=1 to call the real OCR servers")
 def test_live_one_sample_per_domain(browser, repo_site, output_dir):
     ctx, page, errors = open_page(browser, repo_site, live=True)
+    without_stored_text(page)
     page.wait_for_function("() => samples.data !== null")
     data = manifest_of(page)
     results = []
