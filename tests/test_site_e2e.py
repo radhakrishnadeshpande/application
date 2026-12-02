@@ -224,7 +224,7 @@ def test_missing_image_and_bad_manifest_entries(browser, fixture_site, tmp_path)
 # ----------------------------------------------------------------------------
 # The repository as it is (real samples/manifest.json) and the existing workflow
 # ----------------------------------------------------------------------------
-def test_repo_page_and_existing_upload_workflow(browser, repo_site, tmp_path, output_dir):
+def test_repo_page_samples_only_workflow(browser, repo_site, tmp_path, output_dir):
     api = Api()
     ctx, page, errors = open_page(browser, repo_site, api)
     page.wait_for_function("() => samples.data !== null || samples.error !== null")
@@ -237,22 +237,31 @@ def test_repo_page_and_existing_upload_workflow(browser, repo_site, tmp_path, ou
             expect(page.locator("#sampleLangs .script")).to_have_count(n)
         else:
             expect(page.locator("#sampleInfo")).to_contain_text("No reference samples have been added")
-    # existing upload -> convert -> extract table flow, unchanged
+    # uploads are switched off (CONFIG.allowUploads): no upload controls, and a file is ignored
     from conftest import fixture_png
     img = tmp_path / "upload.png"
     img.write_bytes(fixture_png("upload", 640, 880, 5))
-    page.click("#mPrinted")
-    page.click('#scripts .script:has-text("Telugu")')
+    for sel in ("#drop", "#emptyBrowse"):
+        expect(page.locator(sel)).to_be_hidden()
+    expect(page.locator("#empty")).to_contain_text("Pick a reference sample to begin")
     page.set_input_files("#fileInput", str(img))
+    page.evaluate("""() => { const dt = new DataTransfer();
+        dt.items.add(new File([new Uint8Array([137, 80, 78, 71])], 'x.png', {type: 'image/png'}));
+        document.dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt})); }""")
+    page.wait_for_timeout(500)
+    assert page.evaluate("() => state.pages.length") == 0
+    # a reference sample without stored text (a table page) -> convert -> extract table, via the server
+    page.click('#domainSeg button[data-domain="table"]')
+    page.click('#sampleLangs .script[data-lang="te"]')
+    page.click('#sampleGrid .thumb[data-k="0"]')
     page.wait_for_function("() => state.pages.length === 1")
     page.click("#convertPage")
     wait_idle(page)
     assert api.calls[-1]["api"] == "text" and api.calls[-1]["language"] == "te" and api.calls[-1]["modality"] == "printed"
     expect(page.locator("#doc")).to_contain_text("MOCK te printed shashiocr")
-    page.check("#cropped")
     page.click("#extractTable")
     wait_idle(page)
-    assert api.calls[-1] == {**api.calls[-1], "api": "table", "lang": "te", "modality": "printed", "mode": "table"}
+    assert api.calls[-1] == {**api.calls[-1], "api": "table", "lang": "te", "modality": "printed", "mode": "auto"}
     page.click("#mHand")
     expect(page.locator("#mHand")).to_have_attribute("aria-pressed", "true")
     # every language tile in the main picker is still enabled/disabled by its own index

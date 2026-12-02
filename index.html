@@ -368,7 +368,7 @@ kbd{font-family:var(--ui);font-size:12.5px;font-weight:600;padding:1px 7px;borde
 
     <section class="step">
       <div class="step-head"><span class="n">3</span><h2>Pages</h2><span id="pageCount" class="aside"></span></div>
-      <div id="drop" class="drop" role="button" tabindex="0" aria-label="Add images or PDFs">
+      <div id="drop" class="drop" role="button" tabindex="0" aria-label="Add images or PDFs" hidden>
         <b>Add scans or PDFs</b>
         <span>Drop files, click to browse, or paste an image</span>
       </div>
@@ -431,9 +431,10 @@ kbd{font-family:var(--ui);font-size:12.5px;font-weight:600;padding:1px 7px;borde
       <div id="empty" class="empty">
         <div class="card">
           <div class="big" aria-hidden="true">अ ఆ ਕ</div>
-          <h3>Add a page to begin</h3>
-          <p>Drop scans or PDFs anywhere in this window, or paste an image with <kbd>Ctrl</kbd> <kbd>V</kbd>. You can also pick a reference sample on the left.</p>
-          <button id="emptyBrowse" class="btn primary">Choose files</button>
+          <h3 id="emptyTitle">Pick a reference sample to begin</h3>
+          <p id="emptyText">Choose a type and a language under <b>Reference samples</b> on the left, click a page to open it, then press <b>Convert this page</b>.</p>
+          <p id="emptyUpload" hidden>Drop scans or PDFs anywhere in this window, or paste an image with <kbd>Ctrl</kbd> <kbd>V</kbd>. You can also pick a reference sample on the left.</p>
+          <button id="emptyBrowse" class="btn primary" hidden>Choose files</button>
         </div>
       </div>
       <div id="rotNote" class="rot-note" hidden></div>
@@ -477,7 +478,7 @@ kbd{font-family:var(--ui);font-size:12.5px;font-weight:600;padding:1px 7px;borde
             <label class="check"><input id="optHeadings" type="checkbox" checked>Show page names</label>
             <label class="check"><input id="optRules" type="checkbox" checked>Line between pages</label>
             <label class="check"><input id="optCollapse" type="checkbox" checked>Remove extra blank lines</label>
-            <label class="check"><input id="optAuto" type="checkbox">Convert pages as soon as they are added</label>
+            <label class="check" id="optAutoRow"><input id="optAuto" type="checkbox">Convert pages as soon as they are added</label>
           </div>
           <hr>
           <button id="clearOutput" class="danger">Clear converted text</button>
@@ -514,7 +515,7 @@ kbd{font-family:var(--ui);font-size:12.5px;font-weight:600;padding:1px 7px;borde
     <dt><kbd>Ctrl</kbd> <kbd>Enter</kbd></dt><dd>Convert this page</dd>
     <dt><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Enter</kbd></dt><dd>Convert all pages</dd>
     <dt><kbd>T</kbd></dt><dd>Extract table from this page</dd>
-    <dt><kbd>Ctrl</kbd> <kbd>V</kbd></dt><dd>Add an image from the clipboard</dd>
+    <dt id="keyPaste" hidden><kbd>Ctrl</kbd> <kbd>V</kbd></dt><dd id="keyPasteDd" hidden>Add an image from the clipboard</dd>
     <dt><kbd>Ctrl</kbd> <kbd>S</kbd></dt><dd>Export as plain text</dd>
     <dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Previous or next page</dd>
     <dt><kbd>+</kbd> <kbd>−</kbd></dt><dd>Zoom in or out</dd>
@@ -553,6 +554,9 @@ const CONFIG = {
   // tools/link_stored_text.py) is read from that file after a random wait in this
   // range instead of calling the server. Set useStoredText to false to always use the server.
   useStoredText: true,
+  // Let people add their own images and PDFs (browse, drag and drop, paste).
+  // Off: only the reference samples can be opened and read.
+  allowUploads: false,
   storedDelayMs: [10000, 18000], // counted from the click, so the text shows in under 20 s
   apiKey: "",
   pdfScale: 2,          // PDF render scale (2 = about 150 dpi for A4)
@@ -1062,26 +1066,38 @@ async function addFiles(list) {
 }
 const range = (a, b) => Array.from({ length: b - a }, (_, k) => a + k);
 
-$("#fileInput").onchange = e => { addFiles(e.target.files); e.target.value = ""; };
-const browse = () => $("#fileInput").click();
+// Uploads (browse, drop, paste) only when CONFIG.allowUploads is on; otherwise their controls
+// stay hidden and only the reference samples can be opened.
+for (const id of ["drop", "emptyBrowse", "emptyUpload", "keyPaste", "keyPasteDd", "optAutoRow"]) $("#" + id).hidden = !CONFIG.allowUploads;
+for (const id of ["emptyText"]) $("#" + id).hidden = CONFIG.allowUploads;
+if (CONFIG.allowUploads) $("#emptyTitle").textContent = "Add a page to begin";
+
+$("#fileInput").onchange = e => { if (CONFIG.allowUploads) addFiles(e.target.files); e.target.value = ""; };
+const browse = () => { if (CONFIG.allowUploads) $("#fileInput").click(); };
 $("#drop").onclick = browse;
 $("#drop").onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); browse(); } };
 $("#emptyBrowse").onclick = browse;
 
-// Drop anywhere in the window
+// Drop anywhere in the window. With uploads off a dropped file is ignored (and the
+// browser is kept from opening it in place of the page).
 let dragDepth = 0;
 const hasFiles = e => [...(e.dataTransfer?.types || [])].includes("Files");
-window.addEventListener("dragenter", e => { if (!hasFiles(e)) return; e.preventDefault(); dragDepth++; $("#dropCover").hidden = false; });
-window.addEventListener("dragover", e => { if (hasFiles(e)) e.preventDefault(); });
+window.addEventListener("dragenter", e => {
+  if (!hasFiles(e)) return; e.preventDefault();
+  if (!CONFIG.allowUploads) return;
+  dragDepth++; $("#dropCover").hidden = false;
+});
+window.addEventListener("dragover", e => { if (hasFiles(e)) { e.preventDefault(); if (!CONFIG.allowUploads) e.dataTransfer.dropEffect = "none"; } });
 window.addEventListener("dragleave", e => { if (!hasFiles(e)) return; if (--dragDepth <= 0) { dragDepth = 0; $("#dropCover").hidden = true; } });
 window.addEventListener("drop", e => {
   if (!hasFiles(e)) return;
   e.preventDefault(); dragDepth = 0; $("#dropCover").hidden = true;
-  addFiles(e.dataTransfer.files);
+  if (CONFIG.allowUploads) addFiles(e.dataTransfer.files);
 });
 
 // Paste an image
 document.addEventListener("paste", e => {
+  if (!CONFIG.allowUploads) return;
   if (/^(TEXTAREA|INPUT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
   const files = [...(e.clipboardData?.items || [])]
     .filter(i => i.kind === "file" && i.type.startsWith("image/"))
@@ -1574,7 +1590,7 @@ function rebuild() {
   if (!conv.length) {
     doc.innerHTML = state.pages.length
       ? `<div class="placeholder"><div><b>Nothing converted yet</b>Choose the language and writing type, then press Convert this page.</div></div>`
-      : `<div class="placeholder"><div><b>Your text will appear here</b>Add a page on the left to start.</div></div>`;
+      : `<div class="placeholder"><div><b>Your text will appear here</b>${CONFIG.allowUploads ? "Add a page on the left to start." : "Open a reference sample on the left to start."}</div></div>`;
   } else {
     const multi = state.pages.length > 1;
     const parts = [];
@@ -1616,7 +1632,7 @@ function renderCurrent() {
   const p = state.pages[state.cur];
   // Edit page
   const ta = $("#editText");
-  if (!p) { ta.value = ""; ta.disabled = true; ta.placeholder = "Add a page to edit its text."; }
+  if (!p) { ta.value = ""; ta.disabled = true; ta.placeholder = CONFIG.allowUploads ? "Add a page to edit its text." : "Open a reference sample to edit its text."; }
   else if (p.kind === "table") { ta.value = ""; ta.disabled = true; ta.placeholder = "This page was read as a table. Edit it in the Table tab."; }
   else if (!p.kind) { ta.value = ""; ta.disabled = true; ta.placeholder = "Convert this page first. Its text will appear here for editing."; }
   else { ta.disabled = false; ta.placeholder = ""; if (ta.value !== p.text) ta.value = p.text || ""; }
