@@ -106,8 +106,9 @@ the section.
 ### Stored output for printed and handwritten samples
 
 Printed and handwritten samples are not sent to the OCR server. Clicking one
-opens and reads it: after a random 10–20 s (`storedDelayMs` in `CONFIG`) the page
-shows the sample's stored model output. Tables, and pages people upload
+opens and reads it: a random 10–18 s after the click (`storedDelayMs` in `CONFIG`,
+counted from the click, image download included) the page shows the sample's
+stored model output, so it always appears in under 20 s on a normal connection. Tables, and pages people upload
 themselves, still go to the server.
 
 - Printed: `printed_groundtruth/<lang>/<NN>.txt` (shashiocr output, made with

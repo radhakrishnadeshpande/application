@@ -553,7 +553,7 @@ const CONFIG = {
   // tools/link_stored_text.py) is read from that file after a random wait in this
   // range instead of calling the server. Set useStoredText to false to always use the server.
   useStoredText: true,
-  storedDelayMs: [10000, 20000],
+  storedDelayMs: [10000, 18000], // counted from the click, so the text shows in under 20 s
   apiKey: "",
   pdfScale: 2,          // PDF render scale (2 = about 150 dpi for A4)
   maxPdfPages: 200,
@@ -933,8 +933,13 @@ async function storedText(p, signal) {
     text = await r.text();
   } catch { return null; }
   if (!text.trim()) return null;
+  // The wait counts from the click that opened the sample (image download included),
+  // so the text appears within storedDelayMs of the click.
+  const since = st.openedAt ?? performance.now();
+  delete st.openedAt;
   const [a, b] = CONFIG.storedDelayMs || [0, 0];
-  await sleep(a + Math.random() * Math.max(0, b - a), signal);
+  const total = a + Math.random() * Math.max(0, b - a);
+  await sleep(Math.max(0, total - (performance.now() - since)), signal);
   return [{ text: text.trim(), meta: { source: "stored", file: st.url } }];
 }
 
@@ -945,6 +950,7 @@ function openSample(d, l, k) {
   if (have >= 0) { showPage(have); return Promise.resolve(have); }
   if (samples.opening.has(s.id)) return samples.opening.get(s.id);
   const name = sampleName(d, l, k);
+  const t0 = performance.now();
   const job = (async () => {
     setRun(`Opening <b>${esc(name)}</b>…`, 0, 0, true);
     try {
@@ -964,7 +970,7 @@ function openSample(d, l, k) {
       const p = makePage(name, src, im.naturalWidth, im.naturalHeight);
       p.sampleId = s.id;
       if (CONFIG.useStoredText && d !== "table" && typeof s.text === "string" && s.text)
-        p.stored = { url: s.text, lang: l, modality: sampleModality(d, s) };
+        p.stored = { url: s.text, lang: l, modality: sampleModality(d, s), openedAt: t0 };
       if (d === "table" && typeof s.cropped === "boolean") p.tableMode = s.cropped ? "table" : "auto";
       state.pages.push(p);
       showPage(state.pages.length - 1);

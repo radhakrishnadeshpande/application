@@ -310,8 +310,8 @@ def test_large_page_is_read_in_bands_after_gateway_timeout(browser, repo_site):
 
 
 def test_sample_with_stored_text_is_read_from_its_file(browser, repo_site):
-    """Clicking a printed or handwritten sample that has stored output shows that text after
-    10-20 s, without calling the OCR server. An uploaded page still goes to the server."""
+    """Clicking a printed or handwritten sample that has stored output shows that text 10-18 s
+    after the click, without calling the OCR server. Other pages still go to the server."""
     import time
     calls = []
     ctx = browser.new_context(viewport={"width": 1440, "height": 900})
@@ -338,7 +338,7 @@ def test_sample_with_stored_text_is_read_from_its_file(browser, repo_site):
         dt = time.time() - t0
         want = (ROOT / data[d][lang][0]["text"]).read_text(encoding="utf-8").strip()
         assert page.evaluate("state.pages[state.cur].text") == want
-        assert 9.5 <= dt <= 25, dt
+        assert 9.5 <= dt < 20, dt                               # 10-18 s from the click
         expect(page.locator("#out")).to_contain_text(want.splitlines()[0])
     assert calls == [], "stored samples must not call the OCR server"
     # once the language no longer matches the sample, the server is used
