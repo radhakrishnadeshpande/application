@@ -310,8 +310,8 @@ def test_large_page_is_read_in_bands_after_gateway_timeout(browser, repo_site):
 
 
 def test_sample_with_stored_text_is_read_from_its_file(browser, repo_site):
-    """Clicking a printed or handwritten sample that has stored output shows that text 10-18 s
-    after the click, without calling the OCR server. Other pages still go to the server."""
+    """Clicking a printed or handwritten sample only opens it. Convert this page then shows its
+    stored output 10-18 s later, without calling the OCR server. Other pages still go to the server."""
     import time
     calls = []
     ctx = browser.new_context(viewport={"width": 1440, "height": 900})
@@ -331,10 +331,13 @@ def test_sample_with_stored_text_is_read_from_its_file(browser, repo_site):
             continue
         page.click(f'#domainSeg button[data-domain="{d}"]')
         page.click(f'#sampleLangs .script[data-lang="{lang}"]')
+        page.click('#sampleGrid .thumb[data-k="0"]')          # clicking the image only opens it
+        page.wait_for_function("n => state.pages.length === n + 1", arg=n)
+        page.wait_for_timeout(1500)
+        assert page.evaluate("[state.pages[state.cur].status, state.pages[state.cur].text, state.busy]") == ["idle", None, False]
         t0 = time.time()
-        page.click('#sampleGrid .thumb[data-k="0"]')          # opening the sample also reads it
-        page.wait_for_function("n => state.pages.length === n + 1 && state.pages[state.cur].status === 'done'",
-                               arg=n, timeout=30_000)
+        page.click("#convertPage")                              # Convert this page reads it
+        page.wait_for_function("() => state.pages[state.cur].status === 'done'", timeout=30_000)
         dt = time.time() - t0
         want = (ROOT / data[d][lang][0]["text"]).read_text(encoding="utf-8").strip()
         assert page.evaluate("state.pages[state.cur].text") == want

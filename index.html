@@ -916,13 +916,11 @@ async function pickSample(k) {
   const d = samples.domain, l = sampleLang(d), s = samples.data[d][l][k];
   samples.pick[`${d}/${l}`] = k;
   sampleContext(d, l, s);
-  const i = await openSample(d, l, k);
-  // Printed and handwritten samples are read straight away (from their stored output).
-  if (i >= 0 && state.pages[i].stored && !state.pages[i].kind) await convertIndices([i], "text");
+  await openSample(d, l, k);
 }
 
 // Stored output for page p, if it is a sample and is still read with the sample's language and
-// writing type. Waits a random 10-20 s first. Returns null when there is no stored file.
+// writing type. Waits a random 10-18 s first. Returns null when there is no stored file.
 async function storedText(p, signal) {
   const st = p.stored;
   if (!st || st.lang !== state.lang || st.modality !== state.modality) return null;
@@ -933,8 +931,8 @@ async function storedText(p, signal) {
     text = await r.text();
   } catch { return null; }
   if (!text.trim()) return null;
-  // The wait counts from the click that opened the sample (image download included),
-  // so the text appears within storedDelayMs of the click.
+  // The wait counts from the Convert / Read this sample click (for "Read this sample" the
+  // image download is included), so the text appears within storedDelayMs of the click.
   const since = st.openedAt ?? performance.now();
   delete st.openedAt;
   const [a, b] = CONFIG.storedDelayMs || [0, 0];
@@ -950,7 +948,6 @@ function openSample(d, l, k) {
   if (have >= 0) { showPage(have); return Promise.resolve(have); }
   if (samples.opening.has(s.id)) return samples.opening.get(s.id);
   const name = sampleName(d, l, k);
-  const t0 = performance.now();
   const job = (async () => {
     setRun(`Opening <b>${esc(name)}</b>…`, 0, 0, true);
     try {
@@ -970,7 +967,7 @@ function openSample(d, l, k) {
       const p = makePage(name, src, im.naturalWidth, im.naturalHeight);
       p.sampleId = s.id;
       if (CONFIG.useStoredText && d !== "table" && typeof s.text === "string" && s.text)
-        p.stored = { url: s.text, lang: l, modality: sampleModality(d, s), openedAt: t0 };
+        p.stored = { url: s.text, lang: l, modality: sampleModality(d, s) };
       if (d === "table" && typeof s.cropped === "boolean") p.tableMode = s.cropped ? "table" : "auto";
       state.pages.push(p);
       showPage(state.pages.length - 1);
@@ -994,7 +991,10 @@ $("#runSample").onclick = async () => {
   const cur = currentSample();
   if (!cur || state.busy) return;
   sampleContext(cur.d, cur.l, cur.s);
+  const t0 = performance.now();
   const i = await openSample(cur.d, cur.l, cur.k);
+  // the stored-text wait counts from this click, image download included
+  if (i >= 0 && state.pages[i].stored) state.pages[i].stored.openedAt = t0;
   if (i >= 0) await convertIndices([i], DOMAINS[cur.d].kind);
 };
 
