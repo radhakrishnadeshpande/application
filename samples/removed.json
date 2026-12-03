@@ -2,24 +2,6 @@
   "note": "Samples taken off the website but kept here as a backup. Their image, thumbnail and stored-text files are still in the repository. To restore one, move its entry back into samples/manifest.json (same domain and language) and run python3 tools/link_stored_text.py.",
   "removed": [
     {
-      "domain": "handwritten",
-      "language": "hi",
-      "site_number": 7,
-      "removed_on": "2026-12-02",
-      "entry": {
-        "src": "samples/handwritten/hi/08.jpg",
-        "thumb": "samples/handwritten/hi/08.thumb.jpg",
-        "source_url": "hw_tables_hindi/hw_challan.png",
-        "modality": "handwritten",
-        "sample_id": "hw_tables_hindi_hw_challan",
-        "sha256": "45214da4485a1ed58ba7c0dceb2cbb77eddf280911806b1a0e3eac1edf6d1123",
-        "width": 850,
-        "height": 1400,
-        "id": "handwritten-hi-8",
-        "text": "ocr_output/handwritten/hi/08.txt"
-      }
-    },
-    {
       "domain": "table",
       "language": "hi",
       "site_number": 1,
@@ -346,44 +328,6 @@
     {
       "domain": "handwritten",
       "language": "hi",
-      "site_number": 7,
-      "removed_on": "2026-12-03",
-      "moved_to": "table",
-      "entry": {
-        "src": "samples/handwritten/hi/09.jpg",
-        "thumb": "samples/handwritten/hi/09.thumb.jpg",
-        "source_url": "hw_tables_hindi/bill.png",
-        "modality": "handwritten",
-        "sample_id": "hw_tables_hindi_bill",
-        "sha256": "b316e5ab920afadb7abeadff94830f585d0214ac7739755bae1f9404e17ea641",
-        "width": 675,
-        "height": 1200,
-        "id": "handwritten-hi-9",
-        "text": "ocr_output/handwritten/hi/09.txt"
-      }
-    },
-    {
-      "domain": "handwritten",
-      "language": "hi",
-      "site_number": 8,
-      "removed_on": "2026-12-03",
-      "moved_to": "table",
-      "entry": {
-        "src": "samples/handwritten/hi/10.jpg",
-        "thumb": "samples/handwritten/hi/10.thumb.jpg",
-        "source_url": "hw_tables_hindi/bill2.png",
-        "modality": "handwritten",
-        "sample_id": "hw_tables_hindi_bill2",
-        "sha256": "dd8020d3f2f193310bcc4381e38325968689a264ec78822f65b1d939c1b71749",
-        "width": 768,
-        "height": 1024,
-        "id": "handwritten-hi-10",
-        "text": "ocr_output/handwritten/hi/10.txt"
-      }
-    },
-    {
-      "domain": "handwritten",
-      "language": "hi",
       "site_number": 9,
       "removed_on": "2026-12-03",
       "moved_to": "table",
@@ -398,25 +342,6 @@
         "height": 1169,
         "id": "handwritten-hi-11",
         "text": "ocr_output/handwritten/hi/11.txt"
-      }
-    },
-    {
-      "domain": "handwritten",
-      "language": "hi",
-      "site_number": 10,
-      "removed_on": "2026-12-03",
-      "moved_to": "table",
-      "entry": {
-        "src": "samples/handwritten/hi/12.jpg",
-        "thumb": "samples/handwritten/hi/12.thumb.jpg",
-        "source_url": "hw_tables_hindi/62.png",
-        "modality": "handwritten",
-        "sample_id": "hw_tables_hindi_62",
-        "sha256": "d1f6dae3457337332729ab91154bc83124b6c8dc4950859a2de74650742e5768",
-        "width": 1169,
-        "height": 826,
-        "id": "handwritten-hi-12",
-        "text": "ocr_output/handwritten/hi/12.txt"
       }
     },
     {
