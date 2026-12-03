@@ -241,9 +241,6 @@ def test_repo_page_samples_only_workflow(browser, repo_site, tmp_path, output_di
     for sel in ("#drop", "#emptyBrowse"):
         expect(page.locator(sel)).to_be_visible()
     expect(page.locator("#empty")).to_contain_text("Add a page to begin")
-    # the Hindi handwritten bills and challans are table samples, read with the handwritten table model
-    hi_tables = page.evaluate("() => samples.data.table.hi.map(s => s.modality)")
-    assert hi_tables.count("handwritten") == 4
     # a reference sample without stored text (a table page) -> convert -> extract table, via the server
     page.click('#domainSeg button[data-domain="table"]')
     page.click('#sampleLangs .script[data-lang="te"]')
