@@ -1542,54 +1542,6 @@
           "width": 1816,
           "height": 882,
           "id": "table-hi-20"
-        },
-        {
-          "src": "samples/table/hi/23.jpg",
-          "thumb": "samples/table/hi/23.thumb.jpg",
-          "source_url": "hw_tables_hindi/bill.png",
-          "modality": "handwritten",
-          "cropped": false,
-          "sample_id": "hw_tables_hindi_bill",
-          "sha256": "b316e5ab920afadb7abeadff94830f585d0214ac7739755bae1f9404e17ea641",
-          "width": 675,
-          "height": 1200,
-          "id": "table-hi-23"
-        },
-        {
-          "src": "samples/table/hi/24.jpg",
-          "thumb": "samples/table/hi/24.thumb.jpg",
-          "source_url": "hw_tables_hindi/bill2.png",
-          "modality": "handwritten",
-          "cropped": false,
-          "sample_id": "hw_tables_hindi_bill2",
-          "sha256": "dd8020d3f2f193310bcc4381e38325968689a264ec78822f65b1d939c1b71749",
-          "width": 768,
-          "height": 1024,
-          "id": "table-hi-24"
-        },
-        {
-          "src": "samples/table/hi/25.jpg",
-          "thumb": "samples/table/hi/25.thumb.jpg",
-          "source_url": "hw_tables_hindi/61.png",
-          "modality": "handwritten",
-          "cropped": false,
-          "sample_id": "hw_tables_hindi_61",
-          "sha256": "43a1177932a1d0b51fefd0274314a8af955f17a09901d5d713d842a06f8dbf0a",
-          "width": 826,
-          "height": 1169,
-          "id": "table-hi-25"
-        },
-        {
-          "src": "samples/table/hi/26.jpg",
-          "thumb": "samples/table/hi/26.thumb.jpg",
-          "source_url": "hw_tables_hindi/62.png",
-          "modality": "handwritten",
-          "cropped": false,
-          "sample_id": "hw_tables_hindi_62",
-          "sha256": "d1f6dae3457337332729ab91154bc83124b6c8dc4950859a2de74650742e5768",
-          "width": 1169,
-          "height": 826,
-          "id": "table-hi-26"
         }
       ],
       "kn": [
