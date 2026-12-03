@@ -237,10 +237,10 @@ def test_repo_page_samples_only_workflow(browser, repo_site, tmp_path, output_di
             expect(page.locator("#sampleLangs .script")).to_have_count(n)
         else:
             expect(page.locator("#sampleInfo")).to_contain_text("No reference samples have been added")
-    # uploads are switched on (CONFIG.allowUploads): the upload controls are shown
-    for sel in ("#drop", "#emptyBrowse"):
-        expect(page.locator(sel)).to_be_visible()
-    expect(page.locator("#empty")).to_contain_text("Add a page to begin")
+    # uploads are switched off (CONFIG.allowUploads): no upload box, only the samples
+    expect(page.locator("#drop")).to_have_count(0)
+    expect(page.locator("#emptyBrowse")).to_be_hidden()
+    expect(page.locator("#empty")).to_contain_text("Pick a reference sample to begin")
     # a reference sample without stored text (a table page) -> convert -> extract table, via the server
     page.click('#domainSeg button[data-domain="table"]')
     page.click('#sampleLangs .script[data-lang="te"]')
