@@ -237,19 +237,13 @@ def test_repo_page_samples_only_workflow(browser, repo_site, tmp_path, output_di
             expect(page.locator("#sampleLangs .script")).to_have_count(n)
         else:
             expect(page.locator("#sampleInfo")).to_contain_text("No reference samples have been added")
-    # uploads are switched off (CONFIG.allowUploads): no upload controls, and a file is ignored
-    from conftest import fixture_png
-    img = tmp_path / "upload.png"
-    img.write_bytes(fixture_png("upload", 640, 880, 5))
+    # uploads are switched on (CONFIG.allowUploads): the upload controls are shown
     for sel in ("#drop", "#emptyBrowse"):
-        expect(page.locator(sel)).to_be_hidden()
-    expect(page.locator("#empty")).to_contain_text("Pick a reference sample to begin")
-    page.set_input_files("#fileInput", str(img))
-    page.evaluate("""() => { const dt = new DataTransfer();
-        dt.items.add(new File([new Uint8Array([137, 80, 78, 71])], 'x.png', {type: 'image/png'}));
-        document.dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt})); }""")
-    page.wait_for_timeout(500)
-    assert page.evaluate("() => state.pages.length") == 0
+        expect(page.locator(sel)).to_be_visible()
+    expect(page.locator("#empty")).to_contain_text("Add a page to begin")
+    # the Hindi handwritten bills and challans are table samples, read with the handwritten table model
+    hi_tables = page.evaluate("() => samples.data.table.hi.map(s => s.modality)")
+    assert hi_tables.count("handwritten") == 4
     # a reference sample without stored text (a table page) -> convert -> extract table, via the server
     page.click('#domainSeg button[data-domain="table"]')
     page.click('#sampleLangs .script[data-lang="te"]')
