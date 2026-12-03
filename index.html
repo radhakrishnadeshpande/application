@@ -366,22 +366,9 @@ kbd{font-family:var(--ui);font-size:12.5px;font-weight:600;padding:1px 7px;borde
       <p id="modelNote" class="model-note"></p>
     </section>
 
-    <section class="step">
-      <div class="step-head"><span class="n">3</span><h2>Pages</h2><span id="pageCount" class="aside"></span></div>
-      <div id="drop" class="drop" role="button" tabindex="0" aria-label="Add images or PDFs" hidden>
-        <b>Add scans or PDFs</b>
-        <span>Drop files, click to browse, or paste an image</span>
-      </div>
-      <input id="fileInput" type="file" accept="application/pdf,image/*" multiple hidden>
-      <ul id="pages" class="pages"></ul>
-      <div id="pagesFoot" class="pages-foot" hidden>
-        <span id="pagesSummary"></span>
-        <button id="clearPages" class="btn quiet sm danger">Remove all</button>
-      </div>
-    </section>
-
     <section class="step convert">
-      <div class="step-head"><span class="n">4</span><h2>Convert</h2></div>
+      <div class="step-head"><span class="n">3</span><h2>Convert</h2><span id="pageCount" class="aside"></span></div>
+      <input id="fileInput" type="file" accept="application/pdf,image/*" multiple hidden>
       <div class="run">
         <button id="convertPage" class="btn primary block" disabled>Convert this page</button>
         <div class="row">
@@ -392,6 +379,11 @@ kbd{font-family:var(--ui);font-size:12.5px;font-weight:600;padding:1px 7px;borde
         <button id="retryFailed" class="btn quiet sm" hidden>Retry failed pages</button>
         <button id="cancelRun" class="btn danger block" hidden>Stop</button>
         <div id="runStatus" class="run-status" aria-live="polite"></div>
+      </div>
+      <ul id="pages" class="pages"></ul>
+      <div id="pagesFoot" class="pages-foot" hidden>
+        <span id="pagesSummary"></span>
+        <button id="clearPages" class="btn quiet sm danger">Remove all</button>
       </div>
     </section>
 
@@ -556,7 +548,7 @@ const CONFIG = {
   useStoredText: true,
   // Let people add their own images and PDFs (browse, drag and drop, paste).
   // Off: only the reference samples can be opened and read.
-  allowUploads: true,
+  allowUploads: false,
   storedDelayMs: [10000, 18000], // counted from the click, so the text shows in under 20 s
   apiKey: "",
   pdfScale: 2,          // PDF render scale (2 = about 150 dpi for A4)
@@ -1068,14 +1060,12 @@ const range = (a, b) => Array.from({ length: b - a }, (_, k) => a + k);
 
 // Uploads (browse, drop, paste) only when CONFIG.allowUploads is on; otherwise their controls
 // stay hidden and only the reference samples can be opened.
-for (const id of ["drop", "emptyBrowse", "emptyUpload", "keyPaste", "keyPasteDd", "optAutoRow"]) $("#" + id).hidden = !CONFIG.allowUploads;
+for (const id of ["emptyBrowse", "emptyUpload", "keyPaste", "keyPasteDd", "optAutoRow"]) $("#" + id).hidden = !CONFIG.allowUploads;
 for (const id of ["emptyText"]) $("#" + id).hidden = CONFIG.allowUploads;
 if (CONFIG.allowUploads) $("#emptyTitle").textContent = "Add a page to begin";
 
 $("#fileInput").onchange = e => { if (CONFIG.allowUploads) addFiles(e.target.files); e.target.value = ""; };
 const browse = () => { if (CONFIG.allowUploads) $("#fileInput").click(); };
-$("#drop").onclick = browse;
-$("#drop").onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); browse(); } };
 $("#emptyBrowse").onclick = browse;
 
 // Drop anywhere in the window. With uploads off a dropped file is ignored (and the
