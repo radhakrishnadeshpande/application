@@ -494,6 +494,101 @@
         "height": 826,
         "id": "table-hi-26"
       }
+    },
+    {
+      "domain": "table",
+      "language": "hi",
+      "site_number": 3,
+      "removed_on": "2026-12-03",
+      "reason": "taken off at the user's request",
+      "entry": {
+        "src": "samples/table/hi/10.jpg",
+        "thumb": "samples/table/hi/10.thumb.jpg",
+        "source_url": "new_table_image_hindi/table1.png",
+        "modality": "printed",
+        "cropped": true,
+        "sample_id": "new_table_image_hindi_table1",
+        "sha256": "b303f3bbc2553f4232a848da5d9776dc73cb3abac627e679ae18da3eefc82e68",
+        "width": 1422,
+        "height": 520,
+        "id": "table-hi-10"
+      }
+    },
+    {
+      "domain": "table",
+      "language": "hi",
+      "site_number": 4,
+      "removed_on": "2026-12-03",
+      "reason": "taken off at the user's request",
+      "entry": {
+        "src": "samples/table/hi/27.jpg",
+        "thumb": "samples/table/hi/27.thumb.jpg",
+        "source_url": "AnnualReport_Hindi_13547.jpg",
+        "modality": "printed",
+        "cropped": false,
+        "sample_id": "AnnualReport_Hindi_13547",
+        "sha256": "6bbdc97c428766b07bb1139e87b742fc7fd6c681d59a860b88ad4ec51d7944c4",
+        "width": 253,
+        "height": 235,
+        "id": "table-hi-27"
+      }
+    },
+    {
+      "domain": "table",
+      "language": "hi",
+      "site_number": 5,
+      "removed_on": "2026-12-03",
+      "reason": "taken off at the user's request",
+      "entry": {
+        "src": "samples/table/hi/28.jpg",
+        "thumb": "samples/table/hi/28.thumb.jpg",
+        "source_url": "AnnualReport_Hindi_13548.jpg",
+        "modality": "printed",
+        "cropped": true,
+        "sample_id": "AnnualReport_Hindi_13548",
+        "sha256": "b5347891ec04f009647fcc725143b52d66d46a401138128708b9d6e5b7efe41c",
+        "width": 476,
+        "height": 236,
+        "id": "table-hi-28"
+      }
+    },
+    {
+      "domain": "table",
+      "language": "hi",
+      "site_number": 7,
+      "removed_on": "2026-12-03",
+      "reason": "taken off at the user's request",
+      "entry": {
+        "src": "samples/table/hi/30.png",
+        "thumb": "samples/table/hi/30.thumb.jpg",
+        "source_url": "GUIDEHindi_17.png",
+        "modality": "printed",
+        "cropped": true,
+        "sample_id": "GUIDEHindi_17",
+        "sha256": "cf2d7783d57d21322ba82eb280ee8ec45ebfa7f057c4ab34f66745993a5b378c",
+        "width": 628,
+        "height": 648,
+        "id": "table-hi-30"
+      }
+    },
+    {
+      "domain": "table",
+      "language": "hi",
+      "site_number": 6,
+      "removed_on": "2026-12-03",
+      "reason": "replaced by a crop of the expenses table (table-hi-32)",
+      "entry": {
+        "src": "samples/table/hi/29.png",
+        "thumb": "samples/table/hi/29.thumb.jpg",
+        "source_url": "GUIDEHindi_10.png",
+        "modality": "printed",
+        "cropped": false,
+        "sample_id": "GUIDEHindi_10",
+        "sha256": "86a5cce5ca17b9e9bbb477c0d9ecc79b0aa6447d13c123b8303b56fc3c962a09",
+        "width": 697,
+        "height": 927,
+        "id": "table-hi-29"
+      }
     }
   ]
 }
